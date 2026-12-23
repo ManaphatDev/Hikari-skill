@@ -1,0 +1,29 @@
+{
+  "skill_name": "user-testing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "เราจะ redesign ขั้นตอนจองคิวในแอปร้านทำผม ช่วยวาง usability test ให้หน่อย",
+      "expected_output": "A one-page plan tied to a decision, 5 participants per segment, realistic task scenarios without UI words, per-task metrics, consent, and a report format.",
+      "files": [],
+      "expectations": [
+        "States the decision the test informs",
+        "About 5 participants per segment, screener included",
+        "Task scenarios avoid UI words",
+        "Records completion, time, errors and a post-task ease rating",
+        "Mentions consent and privacy"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Make a persona for our clinic booking app.",
+      "expected_output": "Asks for or states the evidence basis; labels an assumption-based version as a proto-persona to validate; includes goals, context, pains, JTBD and design implications.",
+      "files": [],
+      "expectations": [
+        "Labels the persona as proto-persona (unvalidated) if no research data was given",
+        "Includes a JTBD statement",
+        "Includes design implications and a plan to validate"
+      ]
+    }
+  ]
+}

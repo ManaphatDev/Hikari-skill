@@ -1,0 +1,54 @@
+{
+  "skill_name": "flows",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "ออกแบบ flow การขอคืนสินค้า ตั้งแต่ลูกค้ากดขอคืนในแอปจนถึงแอดมินอนุมัติคืนเงินในเว็บหลังบ้าน",
+      "expected_output": "A text flow with actors, statuses, branches for rejection and missing info, a status model, a screen list per platform, and open questions.",
+      "files": [],
+      "expectations": [
+        "Flow is written as numbered steps with error/edge branches",
+        "Includes a status model with allowed transitions and who can move them",
+        "Rejection requires a reason",
+        "Maps mobile patterns to web equivalents for the same flow",
+        "Lists open questions or assumptions"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Design the sign-in and onboarding flow for a field-worker app used offline.",
+      "expected_output": "Minimal sign-in with paste/autofill, permissions asked in context, offline behavior defined.",
+      "files": [],
+      "expectations": [
+        "Permissions are requested at the moment of need with a reason",
+        "Defines what works offline after first sign-in",
+        "Session expiry does not lose unsaved work"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Create the information architecture for a clinic management web app with 12 modules and 4 roles.",
+      "expected_output": "Groups modules by user mental model and role into a shallow structure with 3-5 primary areas per role.",
+      "files": [],
+      "expectations": [
+        "Top level per role has about 3-5 most-used destinations",
+        "Navigation differs by role instead of greying out items",
+        "Names use nouns for places and verbs for actions"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "ทำ user flow กับ wireframe ของการจองคิวร้านทำผมในแอปมือถือ ตั้งแต่เลือกร้านจนจองสำเร็จ",
+      "expected_output": "A sitemap or entry context, content priority for key screens, a branching user flow in a consistent notation with error paths, and mid-fidelity grayscale wireframes or a wireflow with annotations and key states.",
+      "files": [],
+      "expectations": [
+        "Distinguishes the user flow (with decisions and error paths) from the screen wireframes",
+        "User flow labels every decision exit and includes at least one error or unavailable-slot path",
+        "Key screens have a content priority (must / should / could) and one named primary action",
+        "Wireframes are grayscale with real Thai content, platform-correct components and numbered annotations",
+        "Includes empty, loading or error states for at least the slot-selection screen",
+        "Screen names are consistent between the flow and the wireframes"
+      ]
+    }
+  ]
+}

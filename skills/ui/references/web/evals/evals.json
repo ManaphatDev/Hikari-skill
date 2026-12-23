@@ -1,0 +1,41 @@
+{
+  "skill_name": "web",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "สร้างหน้ารายการคำสั่งซื้อของระบบหลังร้านค้าออนไลน์ (Next.js + Tailwind) มีค้นหา กรองสถานะ และเลือกหลายรายการเพื่อเปลี่ยนสถานะพร้อมกัน",
+      "expected_output": "A dense admin list page with search, status filter chips stored in the URL, accessible table, bulk-action bar, and responsive fallback below 600px.",
+      "files": [],
+      "expectations": [
+        "Filter and search state is stored in the URL query",
+        "Numbers are right-aligned with tabular figures",
+        "Row navigation uses real links, not div onClick",
+        "Bulk-action bar appears on selection and shows the selected count",
+        "Table has a plan for narrow widths (scroll container or card rows)"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Build a sign-up form for our SaaS. Keep the submit button disabled until everything is valid.",
+      "expected_output": "Pushes back on pre-disabled submit, implements labeled fields with autocomplete, inline errors and focus-to-first-error.",
+      "files": [],
+      "expectations": [
+        "Explains why submit should stay enabled and validate on submit",
+        "Every input has a label and appropriate autocomplete attribute",
+        "Paste is allowed in password and code fields",
+        "On submit errors, focus moves to the first invalid field"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Make our dashboard responsive; on tablets the sidebar covers half the screen.",
+      "expected_output": "Defines layouts for <600, 600-839, 840-1199, >=1200 with sidebar → rail → bottom/top nav transitions.",
+      "files": [],
+      "expectations": [
+        "Uses a navigation rail or collapsible sidebar for 600-1199px",
+        "Defines more than two responsive states",
+        "No horizontal page scroll at 320px"
+      ]
+    }
+  ]
+}

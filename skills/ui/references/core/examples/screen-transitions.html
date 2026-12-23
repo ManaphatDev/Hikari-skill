@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>การเปลี่ยนหน้าจอ 13 แบบ</title>
+<style>
+:root{--bg:#f6f6f3;--surface:#fff;--text:#1d2327;--muted:#4a545c;--line:#c5ccd1;--accent:#0b6a73;--on-accent:#fff;--soft:#e2f0f1;--thumb:#7cc4c9;--scrim:rgba(10,20,24,.45)}
+@media (prefers-color-scheme:dark){:root{--bg:#111517;--surface:#1b2124;--text:#eef1f2;--muted:#b4bec5;--line:#46525a;--accent:#4cc3cd;--on-accent:#0b1f22;--soft:#173236;--thumb:#2a7078;--scrim:rgba(0,0,0,.6)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "IBM Plex Sans Thai","Noto Sans Thai",system-ui,sans-serif}
+main{max-width:980px;margin:0 auto;padding:20px 16px 40px;display:grid;gap:24px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:860px){main{grid-template-columns:minmax(0,380px) minmax(0,1fr);align-items:start}}
+h1{font-size:1.5rem;line-height:1.4;margin:0 0 4px}
+h2{font-size:1rem;line-height:1.5;margin:0 0 8px}
+p{margin:0 0 8px}
+.muted{color:var(--muted)}
+fieldset{border:0;padding:0;margin:0 0 16px}
+legend{font-weight:600;margin-bottom:8px;padding:0}
+.pills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.pills label{display:flex;align-items:center;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);cursor:pointer}
+.pills input{margin-right:8px;width:20px;height:20px;accent-color:var(--accent)}
+.pills label:has(input:checked){border-color:var(--accent);background:var(--soft)}
+.pills label:has(input:focus-visible){outline:3px solid var(--accent);outline-offset:2px}
+.opt{display:flex;align-items:center;gap:8px;min-height:44px}
+.opt input{width:20px;height:20px;accent-color:var(--accent)}
+.opt input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#stage{position:relative;width:min(100%,360px);height:520px;margin:0 auto;border:1px solid var(--line);border-radius:28px;overflow:hidden;background:var(--surface)}
+.screen{position:absolute;inset:0;background:var(--surface);overflow:auto;padding:16px}
+#A{z-index:0}
+#B{z-index:2;visibility:hidden}
+#scrim{position:absolute;inset:0;z-index:1;background:var(--scrim);opacity:0;visibility:hidden;pointer-events:none}
+#stage[data-mode="sheet"] #scrim,#stage[data-mode="drawer"] #scrim,#stage[data-mode="push"] #scrim{visibility:visible}
+#stage[data-mode="sheet"][data-open="true"] #scrim,#stage[data-mode="drawer"][data-open="true"] #scrim{opacity:1}
+#stage[data-mode="drawer"] #B{inset:0 20% 0 0;border-radius:0 20px 20px 0;box-shadow:8px 0 24px rgba(0,0,0,.25)}
+#stage[data-mode="push"] #B{box-shadow:-8px 0 24px rgba(0,0,0,.25)}
+#edge{display:none;position:absolute;left:0;top:0;bottom:0;width:16px;z-index:3;touch-action:none}
+#stage[data-swipe="true"] #edge{display:block}
+#stage[data-mode="sheet"] #B{inset:30% 0 0 0;border-radius:20px 20px 0 0;box-shadow:0 -8px 24px rgba(0,0,0,.25)}
+#stage[data-mode="stack"] #B{inset:8% 0 0 0;border-radius:20px 20px 0 0;box-shadow:0 -8px 24px rgba(0,0,0,.25)}
+#A{transform-origin:50% 0}
+.top{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.top h2{margin:0;flex:1}
+.card{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:12px;margin-bottom:12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.thumb{flex:none;width:56px;height:56px;border-radius:12px;background:var(--thumb)}
+.card h3{font-size:1rem;line-height:1.5;margin:0}
+.card p{margin:0;font-size:.9rem}
+.card .txt{flex:1;min-width:0}
+.more{flex-basis:100%;overflow:hidden}
+.more[hidden]{display:none}
+.more p{margin:0}
+button{font:inherit;min-height:44px;min-width:44px;padding:0 16px;border-radius:10px;border:1px solid var(--accent);background:var(--accent);color:var(--on-accent);cursor:pointer}
+button.ghostbtn{background:transparent;color:var(--accent)}
+button:focus-visible,h2:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hero{height:150px;border-radius:14px;background:var(--thumb);margin:12px 0}
+.ghost{position:absolute;z-index:5;background:var(--thumb);border-radius:12px;transform-origin:0 0;pointer-events:none}
+.facts{display:grid;gap:8px;margin:0;padding:0}
+.facts div{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:8px}
+.facts dt{font-weight:600}
+.facts dd{margin:0}
+#status{min-height:3rem}
+#meter{min-height:3rem}
+@media (max-width:420px){.facts div{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<section aria-labelledby="ttl">
+  <h1 id="ttl">การเปลี่ยนหน้าจอ 13 แบบ</h1>
+  <p class="muted">เลือกแบบ แล้วกด “ดูรายละเอียด” ในโทรศัพท์ กด “กลับ” หรือ Esc เพื่อย้อน แบบ Expand ขยายในที่เดิม กดปุ่มเดิมซ้ำเพื่อยุบ แบบ Push และ Swipe-back ปัดจากขอบซ้ายของหน้ารายละเอียดเพื่อย้อนได้ ตัวอย่างนี้ประกอบกฎใน references/screen-transitions.md</p>
+  <fieldset>
+    <legend>รูปแบบการเปลี่ยน</legend>
+    <div class="pills" id="pills"></div>
+  </fieldset>
+  <label class="opt"><input type="checkbox" id="rm"> ลดการเคลื่อนไหว (จำลอง)</label>
+  <p class="muted" id="rmnote"></p>
+  <h2>แบบที่เลือก</h2>
+  <dl class="facts" id="facts"></dl>
+  <p id="status" role="status" aria-live="polite" class="muted"></p>
+  <p id="meter" class="muted"></p>
+</section>
+
+<div id="stage" data-mode="full" data-open="false">
+  <section class="screen" id="A" aria-label="หน้าค้นหาบริการ">
+    <div class="top"><h2>ค้นหาบริการ</h2></div>
+    <div class="card"><div class="thumb"></div><div class="txt"><h3>นวดแผนไทย 60 นาที</h3><p class="muted">฿450 · สาขาสุขุมวิท</p></div><button type="button" data-act="open">ดูรายละเอียด</button><div class="more" id="more1" hidden><p class="muted">นวดแผนไทยแบบดั้งเดิมจากครูผู้ชำนาญ ใช้แรงกดตามเส้นพลังงาน เหมาะกับคนนั่งทำงานนาน</p></div></div>
+    <div class="card"><div class="thumb"></div><div class="txt"><h3>สปาผ่อนคลายสไตล์ไทย</h3><p class="muted">฿990 · สาขาลาดพร้าว</p></div><button type="button" data-act="open">ดูรายละเอียด</button><div class="more" id="more2" hidden><p class="muted">ห้องส่วนตัวพร้อมสมุนไพรประคบ รวมเครื่องดื่มอุ่นหลังบริการ</p></div></div>
+    <div class="card"><div class="thumb"></div><div class="txt"><h3>อโรมาเธอราปี 90 นาที</h3><p class="muted">฿1,290 · สาขาสีลม</p></div><button type="button" data-act="open">ดูรายละเอียด</button><div class="more" id="more3" hidden><p class="muted">น้ำมันหอมระเหยผสมสูตรเฉพาะ เลือกกลิ่นได้ก่อนเริ่ม</p></div></div>
+  </section>
+  <div id="scrim"></div>
+  <div id="edge" aria-hidden="true"></div>
+  <section class="screen" id="B" aria-label="หน้ารายละเอียดบริการ" inert>
+    <div class="top"><button type="button" class="ghostbtn" id="back">กลับ</button><h2 id="bh" tabindex="-1">นวดแผนไทย 60 นาที</h2></div>
+    <div class="hero" id="hero"></div>
+    <p>นวดคลายกล้ามเนื้อด้วยเทคนิคแผนไทย เลือกเวลาและสาขาได้ในขั้นถัดไป</p>
+    <p class="muted">ยกเลิกฟรีก่อนถึงเวลานัด 24 ชั่วโมง</p>
+    <button type="button">จองคิว</button>
+  </section>
+</div>
+</main>
+
+<script>
+(function(){
+  var META={
+    slide:{name:'Slide',ms:300,rel:'ลึกลงในลำดับชั้น (รายการ → รายละเอียด)',use:'พาผู้ใช้เลื่อนเข้าไปยังหน้าจอระดับที่ลึกขึ้น',avoid:'หน้าที่เป็นเพื่อนกัน เช่น แท็บ',rm:'Dissolve'},
+    fade:{name:'Fade',ms:300,rel:'ปลายทางที่เป็นเพื่อนกัน (แท็บ ตั้งค่า)',use:'สลับแท็บหรือหน้าตั้งค่าให้นุ่มนวล',avoid:'เมื่อผู้ใช้ต้องเห็นว่ามาจากไหน',rm:'คงไว้ (เบาอยู่แล้ว)'},
+    zoom:{name:'Zoom',ms:400,rel:'วัตถุเดิมขยายใหญ่ขึ้น',use:'ขยายการ์ดเป็นเต็มหน้าจอ',avoid:'ต้นทางอยู่นอกจอ หรือพื้นผิวใหญ่มาก',rm:'Dissolve'},
+    shared:{name:'Shared element',ms:400,rel:'วัตถุเดียวกันต่อเนื่องสองหน้า',use:'คงวัตถุเดิมไว้ในสายตาขณะเปลี่ยนหน้า',avoid:'วัตถุสองหน้าไม่ตรงกัน (ครอป/เนื้อหา)',rm:'Cross-fade ของสองกรอบ'},
+    sheet:{name:'Modal sheet',ms:350,rel:'งานย่อยที่ปิดแล้วกลับที่เดิม',use:'จัดการงานย่อยหรือคำสั่งด่วน',avoid:'ขั้นตอนหลายหน้า หรือไม่มีทางปิดที่เห็นชัด',rm:'Fade ของ sheet และฉากหลัง',mode:'sheet',overlay:true,scrim:true},
+    flip:{name:'Flip',ms:400,rel:'อีกด้านของวัตถุเดียวกัน',use:'พลิกการ์ดเพื่อดูข้อมูลอีกด้าน',avoid:'การนำทางไปหน้าอื่น',rm:'Cross-fade สองด้าน'},
+    circle:{name:'Circle reveal',ms:500,rel:'เกิดจากจุดที่แตะ',use:'ขยายหน้าใหม่เป็นวงกลมจากจุดที่แตะ',avoid:'การนำทางทั่วไปที่แตะบ่อย',rm:'Fade'},
+    stack:{name:'Card stack',ms:450,rel:'ชั้นซ้อนบนบริบทเดิม',use:'เพิ่มมิติความลึกด้วยการซ้อนเลเยอร์',avoid:'ซ้อนเกิน 2–3 ชั้น หรือใช้ parallax/blur',rm:'ไม่ย่อ/ไม่เบลอชั้นล่าง: เลื่อนหรือ fade ชั้นบน',mode:'stack',overlay:true},
+    axis:{name:'Shared axis Y',ms:300,rel:'ขั้นตอนต่อเนื่องในลำดับเดียวกัน (แนวตั้ง)',use:'ขยับขึ้น/ลงระยะสั้นพร้อมเฟด บอกว่าเป็นก้าวถัดไปในลำดับ',avoid:'หน้าที่ลึกกว่าในลำดับชั้น (ใช้ Slide)',rm:'Dissolve'},
+    push:{name:'Push + parallax',ms:350,rel:'ลึกลงในลำดับชั้น แบบ iOS',use:'หน้าใหม่เลื่อนเข้าทับ หน้าเดิมเลื่อนช้ากว่าและมืดลง',avoid:'หน้าที่เป็นเพื่อนกัน · ผู้ใช้ตั้งค่าลดการเคลื่อนไหว (parallax เป็นตัวกระตุ้น)',rm:'Dissolve ไม่มี parallax',mode:'push'},
+    swipe:{name:'Swipe-back',ms:350,rel:'ย้อนกลับด้วยนิ้วจากขอบซ้าย (คู่กับ push)',use:'หน้าเลื่อนตามนิ้ว ปล่อยเกินเกณฑ์เพื่อย้อน ปล่อยก่อนถึงเพื่อยกเลิก',avoid:'เว็บที่เบราว์เซอร์/ระบบใช้ท่าทางขอบจออยู่ · เป็นทางเดียวในการย้อน',rm:'ไม่ตามนิ้ว: ปล่อยเกินเกณฑ์แล้ว dissolve',mode:'push'},
+    drawer:{name:'Drawer',ms:300,rel:'แผงข้างจากขอบ (เมนูนำทาง ตัวกรอง)',use:'เลื่อนแผงจากขอบซ้ายทับบริบทเดิมที่ยังเห็นอยู่',avoid:'งานหลายขั้นตอน · แผงกว้างเกือบเต็มจอ (ใช้หน้าใหม่)',rm:'Fade ของแผงและฉากหลัง',mode:'drawer',overlay:true,scrim:true},
+    expand:{name:'Expand',ms:250,rel:'รายละเอียดเพิ่มของรายการเดิม ไม่ออกจากหน้า',use:'กางการ์ดในที่เดิมเพื่อดูข้อมูลเพิ่มสั้นๆ',avoid:'เนื้อหายาวหรือซ้อนกันหลายชั้น',rm:'ไม่ขยับความสูง: fade เนื้อหาเข้า'}
+  };
+  var ORDER=['slide','fade','zoom','shared','sheet','flip','circle','stack','axis','push','swipe','drawer','expand'];
+  var $=function(id){return document.getElementById(id)};
+  var stage=$('stage'),A=$('A'),B=$('B'),scrim=$('scrim'),hero=$('hero'),rmBox=$('rm');
+  var pattern='slide',active='slide',at='A',running=[],endFn=null,opener=null,openedThumb=null;
+  var mq=window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  var pills=$('pills');
+  ORDER.forEach(function(k,i){
+    var l=document.createElement('label'),r=document.createElement('input');
+    r.type='radio';r.name='pat';r.value=k;r.checked=i===0;
+    r.addEventListener('change',function(){finishAll();collapseAll();pattern=k;facts()});
+    l.appendChild(r);l.appendChild(document.createTextNode((i+1<10?'0':'')+(i+1)+' '+META[k].name));
+    pills.appendChild(l);
+  });
+
+  function reduced(){return rmBox.checked||mq.matches}
+  function note(){$('rmnote').textContent=mq.matches?'ระบบของคุณตั้งค่าลดการเคลื่อนไหวไว้ จึงใช้แบบลดการเคลื่อนไหวตลอด':'ติ๊กเพื่อดูแบบที่ใช้เมื่อผู้ใช้ตั้งค่าลดการเคลื่อนไหว (Dissolve 150 ms)'}
+  rmBox.addEventListener('change',facts);
+  function facts(){
+    var m=META[pattern],f=$('facts');note();
+    f.innerHTML='';
+    [['ความสัมพันธ์',m.rel],['ใช้เมื่อ',m.use],['เลี่ยงเมื่อ',m.avoid],['เวลา',m.ms+' ms'],['เมื่อลดการเคลื่อนไหว',m.rm+' · 150 ms']].forEach(function(x){
+      var d=document.createElement('div'),t=document.createElement('dt'),v=document.createElement('dd');
+      t.textContent=x[0];v.textContent=x[1];d.appendChild(t);d.appendChild(v);f.appendChild(d);
+    });
+  }
+
+  function rel(el){var s=stage.getBoundingClientRect(),r=el.getBoundingClientRect();return{x:r.left-s.left,y:r.top-s.top,w:r.width,h:r.height}}
+  var ENTER='cubic-bezier(.05,.7,.1,1)',EXIT='cubic-bezier(.3,0,.8,.15)'; /* M3 emphasized decelerate in, accelerate out */
+  var lifted=[];
+  function anim(el,frames,o){
+    if(lifted.indexOf(el)<0){lifted.push(el);var wc=frames.some(function(f){return f.clipPath})?'clip-path':frames.some(function(f){return f.height})?'':'transform, opacity';if(wc)el.style.willChange=wc}
+    var a=el.animate(frames,Object.assign({fill:'both'},o));running.push(a);return a}
+  function settle(){lifted.forEach(function(el){el.style.willChange=''});lifted=[]}
+  var meterId=0;
+  function meter(ms){
+    var id=++meterId,fr=[],last=performance.now(),stop=last+ms+120;
+    (function tick(t){
+      if(id!==meterId)return;
+      fr.push(t-last);last=t;
+      if(t<stop){requestAnimationFrame(tick);return}
+      var f=fr.slice(1),max=Math.max.apply(null,f),slow=f.filter(function(x){return x>25}).length;
+      window.__meter={frames:f.length,max:max,slow:slow};
+      $('meter').textContent='เฟรมในการเปลี่ยนล่าสุด: '+f.length+' · ช้าที่สุด '+max.toFixed(1)+' ms · เฟรมช้า (>25 ms) '+slow+' (60 fps ≈ 16.7 ms ต่อเฟรม)';
+    })(last);
+  }
+  function finishAll(){
+    running.forEach(function(a){try{a.finish()}catch(e){}});
+    running.forEach(function(a){try{a.cancel()}catch(e){}});
+    running=[];
+    if(endFn){var f=endFn;endFn=null;f()}
+  }
+
+  function go(dir,originBtn,evt){
+    finishAll();
+    if(drag){drag=null;dragClear()}
+    stage.dataset.swipe='false';
+    var kind=dir>0?pattern:active,m=META[kind],red=reduced(),ms=red?150:m.ms,rev=dir<0;
+    if(dir>0){active=kind;stage.dataset.mode=m.mode||'full'}
+    var W=stage.clientWidth,H=stage.clientHeight;
+    var card=originBtn&&originBtn.closest?originBtn.closest('.card'):null;
+    if(dir>0){opener=originBtn;openedThumb=card?card.querySelector('.thumb'):A.querySelector('.thumb')}
+    var thumb=openedThumb,pt;
+    if(dir>0&&evt&&typeof evt.clientX==='number'&&(evt.clientX||evt.clientY)){var s=stage.getBoundingClientRect();pt={x:evt.clientX-s.left,y:evt.clientY-s.top}}
+    else{var b=rel(opener||originBtn||A.querySelector('button'));pt={x:b.x+b.w/2,y:b.y+b.h/2}}
+    A.style.visibility='visible';A.inert=false;B.style.visibility='visible';B.inert=false;
+    B.style.transformOrigin='';
+    var list=[],ghost=null;
+    if(red){
+      if(m.overlay){list.push([B,[{opacity:0},{opacity:1}]]);if(m.scrim)list.push([scrim,[{opacity:0},{opacity:1}]])}
+      else{list.push([A,[{opacity:1},{opacity:0}]],[B,[{opacity:0},{opacity:1}]])}
+    }else if(kind==='slide'){
+      list.push([A,[{transform:'translateX(0)'},{transform:'translateX(-30%)'}]],[B,[{transform:'translateX(100%)'},{transform:'translateX(0)'}]]);
+    }else if(kind==='fade'){
+      list.push([A,[{opacity:1,offset:0},{opacity:0,offset:.33},{opacity:0,offset:1}]],
+                [B,[{opacity:0,transform:'scale(.96)',offset:0},{opacity:0,transform:'scale(.96)',offset:.33},{opacity:1,transform:'scale(1)',offset:1}]]);
+    }else if(kind==='zoom'){
+      B.style.transformOrigin=pt.x+'px '+pt.y+'px';
+      list.push([A,[{opacity:1},{opacity:0}]],[B,[{opacity:0,transform:'scale(.8)'},{opacity:1,transform:'scale(1)'}]]);
+    }else if(kind==='shared'){
+      var h=rel(hero),t=rel(thumb);
+      ghost=document.createElement('div');ghost.className='ghost';
+      ghost.style.cssText='left:'+h.x+'px;top:'+h.y+'px;width:'+h.w+'px;height:'+h.h+'px';
+      stage.appendChild(ghost);hero.style.visibility='hidden';thumb.style.visibility='hidden';
+      list.push([ghost,[{transform:'translate('+(t.x-h.x)+'px,'+(t.y-h.y)+'px) scale('+(t.w/h.w)+','+(t.h/h.h)+')'},{transform:'none'}]],
+                [A,[{opacity:1},{opacity:0}]],[B,[{opacity:0},{opacity:1}]]);
+    }else if(kind==='sheet'){
+      list.push([B,[{transform:'translateY(100%)'},{transform:'translateY(0)'}]],[scrim,[{opacity:0},{opacity:1}]]);
+    }else if(kind==='flip'){
+      var P='perspective(1200px) rotateY(';
+      list.push([A,[{transform:P+'0deg)',opacity:1,offset:0},{transform:P+'-90deg)',opacity:1,offset:.5},{transform:P+'-90deg)',opacity:0,offset:.5001},{transform:P+'-90deg)',opacity:0,offset:1}]],
+                [B,[{transform:P+'90deg)',opacity:0,offset:0},{transform:P+'90deg)',opacity:0,offset:.4999},{transform:P+'90deg)',opacity:1,offset:.5},{transform:P+'0deg)',opacity:1,offset:1}]]);
+    }else if(kind==='circle'){
+      var R=Math.hypot(Math.max(pt.x,W-pt.x),Math.max(pt.y,H-pt.y))+2;
+      list.push([B,[{clipPath:'circle(0px at '+pt.x+'px '+pt.y+'px)'},{clipPath:'circle('+R+'px at '+pt.x+'px '+pt.y+'px)'}]]);
+    }else if(kind==='stack'){
+      list.push([B,[{transform:'translateY(100%)'},{transform:'translateY(0)'}]],[A,[{transform:'scale(1)',opacity:1},{transform:'scale(.94)',opacity:.55}]]);
+    }else if(kind==='axis'){
+      /* demo values: 30 px along the axis; the outgoing screen fades out in the first 30 %, the incoming one fades in after it */
+      list.push([A,[{opacity:1,transform:'translateY(0)',offset:0},{opacity:0,offset:.3},{opacity:0,transform:'translateY(-30px)',offset:1}]],
+                [B,[{opacity:0,transform:'translateY(30px)',offset:0},{opacity:0,offset:.3},{opacity:1,transform:'translateY(0)',offset:1}]]);
+    }else if(kind==='push'||kind==='swipe'){
+      list.push([A,[{transform:'translateX(0)'},{transform:'translateX(-30%)'}]],[B,[{transform:'translateX(100%)'},{transform:'translateX(0)'}]],[scrim,[{opacity:0},{opacity:1}]]);
+    }else if(kind==='drawer'){
+      list.push([B,[{transform:'translateX(-100%)'},{transform:'translateX(0)'}]],[scrim,[{opacity:0},{opacity:1}]]);
+    }
+    var opts={duration:ms,direction:rev?'reverse':'normal',easing:rev?EXIT:ENTER};
+    var anims=list.map(function(x){return anim(x[0],x[1],opts)});
+    meter(ms);
+    window.__t={kind:kind,ms:ms,reduced:red,dir:dir,count:anims.length,durations:anims.map(function(a){return a.effect.getTiming().duration})};
+    stage.dataset.open=dir>0?'true':'false';
+    $('status').textContent=(dir>0?'เปิด':'ย้อนกลับ')+'ด้วย '+(red?'Dissolve (ลดการเคลื่อนไหว)':m.name)+' · '+ms+' ms';
+    endFn=function(){
+      settle();
+      if(ghost){ghost.remove();hero.style.visibility='';thumb.style.visibility=''}
+      B.style.transformOrigin='';
+      if(dir>0){
+        B.style.visibility='visible';B.inert=false;A.inert=true;
+        if(!m.overlay)A.style.visibility='hidden';
+        at='B';$('bh').focus({preventScroll:true});
+        if(kind==='push'||kind==='swipe')stage.dataset.swipe='true';
+      }else{
+        B.style.visibility='hidden';B.inert=true;A.style.visibility='visible';A.inert=false;stage.dataset.mode='full';
+        if(opener&&opener.focus)opener.focus({preventScroll:true});
+        at='A';
+      }
+    };
+    whenDone(anims);
+  }
+  function whenDone(anims){
+    Promise.all(anims.map(function(a){return a.finished.catch(function(){})})).then(function(){
+      if(running.length&&running[0]===anims[0]){running.forEach(function(a){try{a.cancel()}catch(e){}});running=[];var f=endFn;endFn=null;if(f)f()}
+    });
+  }
+
+  /* Expand: in-place disclosure. Height is the one property animated outside transform/opacity; keep panels short. */
+  function collapseAll(){
+    document.querySelectorAll('#A button[aria-expanded="true"]').forEach(function(b){
+      b.setAttribute('aria-expanded','false');var p=b.closest('.card').querySelector('.more');if(p)p.hidden=true});
+  }
+  function toggleExpand(btn){
+    finishAll();
+    var p=btn.closest('.card').querySelector('.more'),open=btn.getAttribute('aria-expanded')!=='true',red=reduced(),m=META.expand,ms=red?150:m.ms;
+    btn.setAttribute('aria-expanded',open?'true':'false');btn.setAttribute('aria-controls',p.id);
+    if(open)p.hidden=false;
+    var h=p.scrollHeight;
+    var frames=red?[{opacity:0},{opacity:1}]:[{height:'0px',opacity:0},{height:h+'px',opacity:1}];
+    var a=anim(p,frames,{duration:ms,direction:open?'normal':'reverse',easing:open?ENTER:EXIT});
+    meter(ms);
+    window.__t={kind:'expand',ms:ms,reduced:red,dir:open?1:-1,count:1,durations:[a.effect.getTiming().duration]};
+    $('status').textContent=(open?'ขยาย':'ยุบ')+'ด้วย '+(red?'Fade (ลดการเคลื่อนไหว)':m.name)+' · '+ms+' ms';
+    endFn=function(){settle();if(!open)p.hidden=true};
+    whenDone([a]);
+  }
+
+  /* Swipe-back: the screen follows the finger from the left edge. Release past 40 % of the width, or a quick flick, to go back. */
+  var edge=$('edge'),drag=null;
+  function dragApply(p,w){B.style.transform='translateX('+(p*w)+'px)';A.style.transform='translateX('+(-30+30*p)+'%)';scrim.style.opacity=String(1-p)}
+  function dragClear(){B.style.transform='';A.style.transform='';scrim.style.opacity=''}
+  function backEnd(){
+    settle();dragClear();
+    B.style.visibility='hidden';B.inert=true;A.style.visibility='visible';A.inert=false;
+    stage.dataset.mode='full';stage.dataset.swipe='false';stage.dataset.open='false';
+    if(opener&&opener.focus)opener.focus({preventScroll:true});
+    at='A';
+  }
+  edge.addEventListener('pointerdown',function(e){
+    if(at!=='B'||(e.pointerType==='mouse'&&e.button!==0))return;
+    finishAll();
+    drag={id:e.pointerId,x0:e.clientX,w:stage.clientWidth,p:0,v:0,lx:e.clientX,lt:e.timeStamp};
+    try{edge.setPointerCapture(e.pointerId)}catch(_){}
+    if(!reduced()){A.style.visibility='visible';dragApply(0,drag.w)}
+  });
+  edge.addEventListener('pointermove',function(e){
+    if(!drag||e.pointerId!==drag.id)return;
+    drag.p=Math.min(1,Math.max(0,e.clientX-drag.x0)/drag.w);
+    var dt=e.timeStamp-drag.lt;if(dt>0)drag.v=(e.clientX-drag.lx)/dt;
+    drag.lx=e.clientX;drag.lt=e.timeStamp;
+    if(!reduced())dragApply(drag.p,drag.w);
+  });
+  function endDrag(e,cancelled){
+    if(!drag||e.pointerId!==drag.id)return;
+    var d=drag;drag=null;
+    var commit=!cancelled&&(d.p>.4||d.v>.5),red=reduced();
+    if(red){if(commit)go(-1,$('back'));return}
+    var ms=commit?Math.max(150,Math.round(META[active].ms*(1-d.p))):150,w=d.w,list;
+    if(commit){
+      stage.dataset.open='false';stage.dataset.swipe='false';
+      list=[[B,[{transform:'translateX('+(d.p*w)+'px)'},{transform:'translateX('+w+'px)'}]],[A,[{transform:'translateX('+(-30+30*d.p)+'%)'},{transform:'translateX(0%)'}]],[scrim,[{opacity:1-d.p},{opacity:0}]]];
+      endFn=backEnd;
+    }else{
+      list=[[B,[{transform:'translateX('+(d.p*w)+'px)'},{transform:'translateX(0px)'}]],[A,[{transform:'translateX('+(-30+30*d.p)+'%)'},{transform:'translateX(-30%)'}]],[scrim,[{opacity:1-d.p},{opacity:1}]]];
+      endFn=function(){settle();dragClear();A.style.visibility='hidden'};
+    }
+    var anims=list.map(function(x){return anim(x[0],x[1],{duration:ms,easing:commit?EXIT:ENTER})});
+    meter(ms);
+    window.__t={kind:'swipe-'+(commit?'commit':'cancel'),ms:ms,reduced:false,dir:commit?-1:0,count:anims.length,durations:anims.map(function(a){return a.effect.getTiming().duration}),p:d.p,v:d.v};
+    $('status').textContent=commit?'ย้อนกลับด้วยการปัด · '+ms+' ms':'ยกเลิกการปัด · '+ms+' ms';
+    whenDone(anims);
+  }
+  edge.addEventListener('pointerup',function(e){endDrag(e,false)});
+  edge.addEventListener('pointercancel',function(e){endDrag(e,true)});
+
+  document.querySelectorAll('button[data-act="open"]').forEach(function(b){b.addEventListener('click',function(e){if(pattern==='expand'){toggleExpand(b);return}finishAll();if(at==='A')go(1,b,e)})});
+  $('back').addEventListener('click',function(){finishAll();if(at==='B')go(-1,$('back'))});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){finishAll();if(at==='B')go(-1,$('back'))}});
+  facts();
+})();
+</script>
+</body>
+</html>

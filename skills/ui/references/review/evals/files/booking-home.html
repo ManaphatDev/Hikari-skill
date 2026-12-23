@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>App</title>
+<style>
+  body { margin: 0; font-family: Inter, sans-serif; background: #f5f3ff; }
+  .screen { width: 390px; height: 100vh; overflow: auto; }
+  .hero { background: linear-gradient(135deg, #7c3aed, #ec4899); color: #fff; padding: 32px 20px 48px; border-radius: 0 0 32px 32px; text-align: center; }
+  .hero h1 { margin: 0; font-size: 28px; letter-spacing: 0.04em; line-height: 1.1; }
+  .hero p { color: #e9d5ff; margin: 6px 0 0; }
+  .search { margin: -24px 20px 0; }
+  .search input { width: 100%; height: 44px; border: 0; border-radius: 24px; padding: 0 16px; font-size: 13px; box-shadow: 0 8px 24px rgba(124,58,237,.25); outline: none; }
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 20px; }
+  .card { background: #fff; border-radius: 24px; padding: 16px; box-shadow: 0 10px 30px rgba(0,0,0,.08); }
+  .card .card { box-shadow: 0 4px 12px rgba(0,0,0,.06); padding: 10px; margin-top: 8px; }
+  .num { font-size: 26px; font-weight: 800; background: linear-gradient(90deg,#7c3aed,#ec4899); -webkit-background-clip: text; color: transparent; }
+  .label { color: #9ca3af; font-size: 12px; }
+  .btn { display: inline-block; height: 32px; line-height: 32px; padding: 0 12px; border-radius: 24px; background: #a78bfa; color: #fff; font-size: 12px; }
+  .nav { position: fixed; bottom: 0; width: 390px; display: flex; justify-content: space-around; background: #fff; padding: 10px 0; }
+  .nav div { font-size: 22px; width: 28px; height: 28px; }
+</style>
+</head>
+<body>
+<div class="screen">
+  <div class="hero">
+    <h1>Welcome back, John! 👋</h1>
+    <p>✨ Unlock your best look today ✨</p>
+  </div>
+  <div class="search"><input placeholder="ค้นหาร้านหรือบริการ"></div>
+  <div class="stats">
+    <div class="card"><div class="num">12</div><div class="label">การจองทั้งหมด</div></div>
+    <div class="card"><div class="num">98%</div><div class="label">ความพึงพอใจ</div></div>
+    <div class="card"><div class="num">5</div><div class="label">ร้านโปรด</div></div>
+    <div class="card"><div class="num">1.2K</div><div class="label">แต้มสะสม</div></div>
+  </div>
+  <div style="padding: 0 20px 120px">
+    <div class="card">
+      <div style="font-weight:700">🚀 Recent activity</div>
+      <div class="card">ตัดผม · ร้านบ้านช่างผมสุขุมวิท 101/1 ซอยปุณณวิถี · พรุ่งนี้ 14:00<br><span class="btn" onclick="go()">ดูรายละเอียด</span></div>
+      <div class="card">ทำสีผม · Hair Lab · 3 วันที่แล้ว</div>
+    </div>
+  </div>
+  <div class="nav">
+    <div onclick="nav('home')">🏠</div>
+    <div onclick="nav('search')">🔍</div>
+    <div onclick="nav('book')">📅</div>
+    <div onclick="nav('me')">👤</div>
+  </div>
+</div>
+</body>
+</html>

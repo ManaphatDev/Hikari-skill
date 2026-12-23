@@ -1,0 +1,41 @@
+{
+  "skill_name": "mobile",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "ทำหน้าแจ้งซ่อมของแอปลูกบ้านคอนโด (PWA) ต้องแนบรูปและเลือกหมวดปัญหา",
+      "expected_output": "A PWA form with direct camera capture, category picker, sticky bottom submit respecting safe areas, and an offline/queued state.",
+      "files": [],
+      "expectations": [
+        "Primary action is a sticky bottom button at least 48px tall with safe-area padding",
+        "Inputs use font-size of at least 16px and labels above fields",
+        "Shows the captured photo with a retake/remove option",
+        "Describes behavior when offline (saved locally and queued)",
+        "Does not use 100vh for the screen height"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Our Android app has 7 top-level sections. Design the navigation for phones and tablets.",
+      "expected_output": "Limits the navigation bar to the most-used destinations, moves the rest one level down, and adapts bar → rail → drawer by window size class.",
+      "files": [],
+      "expectations": [
+        "Navigation bar on compact width has 3-5 destinations, not 7",
+        "Uses navigation rail for medium width (600-839dp)",
+        "Mentions NavigationSuiteScaffold or equivalent adaptive behavior",
+        "Does not use a hamburger menu as the primary navigation on phones"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Add swipe-to-delete to the messages list in our iOS app.",
+      "expected_output": "Implements swipe actions plus a visible alternative and Undo, without blocking edge-swipe back.",
+      "files": [],
+      "expectations": [
+        "Provides a non-gesture alternative (context menu or edit mode)",
+        "Uses Undo or confirmation appropriate to reversibility",
+        "Does not interfere with the system edge-swipe back gesture"
+      ]
+    }
+  ]
+}

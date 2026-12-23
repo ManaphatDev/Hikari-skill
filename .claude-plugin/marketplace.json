@@ -1,0 +1,14 @@
+{
+  "name": "hikari-skill",
+  "description": "Hikari, a UI/UX skill plugin.",
+  "owner": {
+    "name": "ManaphatDev"
+  },
+  "plugins": [
+    {
+      "name": "hikari",
+      "source": "./",
+      "description": "UI/UX craft for mobile and web: one skill with build, plan, review, fix and docs, plus automatic checks."
+    }
+  ]
+}

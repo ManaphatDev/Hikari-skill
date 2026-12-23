@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create account · Acme</title>
+<style>
+  body { margin: 0; font-family: system-ui, sans-serif; color: #111; }
+  header { position: fixed; top: 0; left: 0; right: 0; height: 96px; background: #fff; border-bottom: 1px solid #eee; display: flex; align-items: center; padding: 0 24px; z-index: 10; }
+  main { padding: 24px; display: grid; place-items: center; }
+  form { width: 100%; max-width: 360px; display: flex; flex-direction: column; gap: 12px; }
+  label { font-size: 14px; font-weight: 600; }
+  input { height: 44px; border: 1px solid #e5e7eb; border-radius: 8px; padding: 0 12px; font-size: 16px; outline: none; }
+  input:focus-visible { border-color: #c7d2fe; }
+  .err { color: #ef4444; font-size: 13px; }
+  button { height: 44px; border: 0; border-radius: 8px; background: #4f46e5; color: #fff; font-size: 15px; }
+</style>
+</head>
+<body>
+<header><strong>Acme</strong></header>
+<main>
+  <form id="f" novalidate>
+    <h1>Create account</h1>
+    <label for="name">Full name</label>
+    <input id="name" name="name" autocomplete="name">
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" autocomplete="email">
+    <label for="pw">Password</label>
+    <input id="pw" name="password" type="password" autocomplete="new-password">
+    <label for="pw2">Confirm password</label>
+    <input id="pw2" name="password2" type="password" autocomplete="new-password">
+    <p class="err" id="err" aria-live="polite"></p>
+    <button type="submit">Create account</button>
+    <div class="login" onclick="location.href='/login'">Already have an account? Log in</div>
+  </form>
+</main>
+<script>
+  const f = document.getElementById('f');
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const empty = [...f.querySelectorAll('input')].find(i => !i.value);
+    if (empty) { document.getElementById('err').textContent = 'Please fill in ' + empty.previousElementSibling.textContent + '.'; empty.focus(); return; }
+    const r = await fetch('/api/signup', { method: 'POST', body: new FormData(f) });
+    if (!r.ok) { document.getElementById('err').textContent = 'Something went wrong (422).'; }
+  });
+</script>
+</body>
+</html>

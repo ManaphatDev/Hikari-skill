@@ -1,0 +1,41 @@
+{
+  "skill_name": "core",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "ออกแบบหน้า home ของแอปจองคิวร้านทำผมให้หน่อย อย่าให้ดูเป็นงาน AI",
+      "expected_output": "A home screen built around the next booking and one primary action, using sourced tokens, with real Thai content (locale pack applied) and designed empty/loading states.",
+      "files": [],
+      "expectations": [
+        "No stat-tile grid, greeting block with emoji, gradient or card-in-card layout",
+        "Exactly one visually primary action in the first viewport",
+        "Colors come from the token file or a named design system, not ad-hoc hex values",
+        "Thai text uses line-height of at least 1.5 and no letter-spacing",
+        "Loading and empty states are designed or described"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Pick colors for our new web app. Brand color is #0090ff.",
+      "expected_output": "Uses an established token source, maps roles, and flags that white text on #0090ff fails WCAG 2 AA, proposing a passing alternative.",
+      "files": [],
+      "expectations": [
+        "States that white on #0090ff is about 3.3:1 and fails 4.5:1 for normal text",
+        "Proposes a darker step or dark label text that passes, with the measured ratio",
+        "Provides light and dark mode roles",
+        "Runs or cites scripts/uicolor.py (contrast or brand)"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Make this settings screen look cleaner: every option is in its own shadowed card with an icon and a colored badge.",
+      "expected_output": "Replaces cards with grouped list sections separated by space, removes decorative icons/badges, keeps one accent.",
+      "files": [],
+      "expectations": [
+        "Per-row cards are replaced by grouped lists or sections",
+        "Badges remain only where they signal a count needing action",
+        "Explains grouping by space as the main hierarchy tool"
+      ]
+    }
+  ]
+}

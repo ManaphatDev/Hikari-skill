@@ -1,0 +1,4981 @@
+{
+ "note": "Starting points written by hand from general design practice, not market research. The seed color is run through uicolor.py brand for accessible roles. Fonts are the Thai-capable families listed in visual-directions.md. Check the real market with examples-research before treating an entry as a decision.",
+ "count": 217,
+ "industries": [
+  {
+   "id": "spa",
+   "th": "สปา",
+   "en": "Spa",
+   "group": "Health & wellness",
+   "direction": "premium-restrained",
+   "words": [
+    "calm",
+    "refined"
+   ],
+   "seed": "#5f8a7a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "neon or saturated colors",
+    "harsh or fast animation",
+    "dark-mode-only marketing"
+   ],
+   "aliases": [
+    "สปาเพื่อสุขภาพ",
+    "wellness spa"
+   ]
+  },
+  {
+   "id": "thai-massage",
+   "th": "นวดแผนไทย",
+   "en": "Thai massage shop",
+   "group": "Health & wellness",
+   "direction": "friendly-consumer",
+   "words": [
+    "warm",
+    "trustworthy"
+   ],
+   "seed": "#a0673b",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "dark patterns in the deposit step",
+    "tiny time slots on phone",
+    "stock photos with no real shop"
+   ],
+   "aliases": [
+    "ร้านนวด",
+    "massage"
+   ]
+  },
+  {
+   "id": "wellness-retreat",
+   "th": "รีทรีต",
+   "en": "Wellness retreat",
+   "group": "Health & wellness",
+   "direction": "premium-restrained",
+   "words": [
+    "serene",
+    "natural"
+   ],
+   "seed": "#6b8f71",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "busy sliders",
+    "low-contrast gray body text"
+   ],
+   "aliases": [
+    "retreat",
+    "โยคะรีสอร์ท"
+   ]
+  },
+  {
+   "id": "yoga-studio",
+   "th": "สตูดิโอโยคะ",
+   "en": "Yoga studio",
+   "group": "Health & wellness",
+   "direction": "friendly-consumer",
+   "words": [
+    "calm",
+    "welcoming"
+   ],
+   "seed": "#8a7ba8",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "class schedule hidden behind login",
+    "pastel text that fails contrast"
+   ],
+   "aliases": [
+    "yoga",
+    "พิลาทิส",
+    "pilates"
+   ]
+  },
+  {
+   "id": "gym",
+   "th": "ฟิตเนส",
+   "en": "Gym / fitness club",
+   "group": "Health & wellness",
+   "direction": "bold-youthful",
+   "words": [
+    "energetic",
+    "motivating"
+   ],
+   "seed": "#e0522b",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "neon on black text failing contrast",
+    "join flow with surprise fees"
+   ],
+   "aliases": [
+    "gym",
+    "ยิม",
+    "fitness"
+   ]
+  },
+  {
+   "id": "fitness-app",
+   "th": "แอปออกกำลังกาย",
+   "en": "Fitness tracking app",
+   "group": "Health & wellness",
+   "direction": "friendly-consumer",
+   "words": [
+    "motivating",
+    "clear"
+   ],
+   "seed": "#2b8a6e",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "guilt-driven streak messaging",
+    "tiny numbers on charts"
+   ],
+   "aliases": [
+    "workout",
+    "วิ่ง",
+    "running",
+    "mobile app"
+   ]
+  },
+  {
+   "id": "physio",
+   "th": "กายภาพบำบัด",
+   "en": "Physiotherapy clinic",
+   "group": "Health & wellness",
+   "direction": "calm-utility",
+   "words": [
+    "clear",
+    "reassuring"
+   ],
+   "seed": "#2f7fa8",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "medical clip-art",
+    "exercise instructions with no text alternative"
+   ],
+   "aliases": [
+    "physiotherapy"
+   ]
+  },
+  {
+   "id": "clinic",
+   "th": "คลินิก",
+   "en": "Medical clinic",
+   "group": "Health & wellness",
+   "direction": "calm-utility",
+   "words": [
+    "clear",
+    "trustworthy"
+   ],
+   "seed": "#1f7a8c",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "stock-photo doctors with stethoscopes",
+    "health data collected without consent text"
+   ],
+   "aliases": [
+    "clinic",
+    "คลินิกแพทย์"
+   ]
+  },
+  {
+   "id": "hospital",
+   "th": "โรงพยาบาล",
+   "en": "Hospital",
+   "group": "Health & wellness",
+   "direction": "calm-utility",
+   "words": [
+    "trustworthy",
+    "calm"
+   ],
+   "seed": "#1c6fa5",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "emergency info buried",
+    "dense pages with small text for older patients"
+   ],
+   "aliases": [
+    "hospital",
+    "ผู้ป่วย"
+   ]
+  },
+  {
+   "id": "dentist",
+   "th": "คลินิกทันตกรรม",
+   "en": "Dental clinic",
+   "group": "Health & wellness",
+   "direction": "friendly-consumer",
+   "words": [
+    "clean",
+    "friendly"
+   ],
+   "seed": "#3aa6b9",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "scary tool imagery",
+    "before/after photos without consent"
+   ],
+   "aliases": [
+    "ทันตแพทย์",
+    "dentist",
+    "ฟัน"
+   ]
+  },
+  {
+   "id": "pharmacy",
+   "th": "ร้านขายยา",
+   "en": "Pharmacy",
+   "group": "Health & wellness",
+   "direction": "calm-utility",
+   "words": [
+    "trustworthy",
+    "clear"
+   ],
+   "seed": "#2e8b57",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "dosage text smaller than body",
+    "discount banners covering prescription info"
+   ],
+   "aliases": [
+    "pharmacy",
+    "ยา"
+   ]
+  },
+  {
+   "id": "telemedicine",
+   "th": "แพทย์ออนไลน์",
+   "en": "Telemedicine",
+   "group": "Health & wellness",
+   "direction": "calm-utility",
+   "words": [
+    "reassuring",
+    "simple"
+   ],
+   "seed": "#2a6fb0",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "call controls hidden",
+    "long forms before showing doctor availability"
+   ],
+   "aliases": [
+    "telehealth",
+    "หมอออนไลน์"
+   ]
+  },
+  {
+   "id": "mental-health",
+   "th": "สุขภาพจิต",
+   "en": "Mental wellbeing app",
+   "group": "Health & wellness",
+   "direction": "friendly-consumer",
+   "words": [
+    "gentle",
+    "safe"
+   ],
+   "seed": "#7a8fc4",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "alarming red for mood states",
+    "streak pressure"
+   ],
+   "aliases": [
+    "therapy",
+    "จิตแพทย์",
+    "mindfulness",
+    "mobile app"
+   ]
+  },
+  {
+   "id": "elder-care",
+   "th": "ดูแลผู้สูงอายุ",
+   "en": "Elder care",
+   "group": "Health & wellness",
+   "direction": "calm-utility",
+   "words": [
+    "clear",
+    "respectful"
+   ],
+   "seed": "#3b7d6b",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "text under 16px",
+    "gesture-only actions"
+   ],
+   "aliases": [
+    "ผู้สูงอายุ",
+    "nursing home"
+   ]
+  },
+  {
+   "id": "vet",
+   "th": "คลินิกสัตว์",
+   "en": "Veterinary clinic",
+   "group": "Health & wellness",
+   "direction": "friendly-consumer",
+   "words": [
+    "caring",
+    "friendly"
+   ],
+   "seed": "#3f9c8d",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "cartoon overload",
+    "appointment forms without pet fields"
+   ],
+   "aliases": [
+    "สัตว์เลี้ยง",
+    "vet",
+    "สัตวแพทย์"
+   ]
+  },
+  {
+   "id": "nutrition",
+   "th": "โภชนาการ",
+   "en": "Nutrition / diet app",
+   "group": "Health & wellness",
+   "direction": "friendly-consumer",
+   "words": [
+    "fresh",
+    "supportive"
+   ],
+   "seed": "#5a9c3f",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "shaming language about weight",
+    "calorie numbers with no context"
+   ],
+   "aliases": [
+    "diet",
+    "อาหารเพื่อสุขภาพ"
+   ]
+  },
+  {
+   "id": "womens-health",
+   "th": "สุขภาพสตรี",
+   "en": "Women's health",
+   "group": "Health & wellness",
+   "direction": "friendly-consumer",
+   "words": [
+    "gentle",
+    "private"
+   ],
+   "seed": "#b0618c",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "pink-by-default stereotype",
+    "sensitive data shown on the lock screen"
+   ],
+   "aliases": [
+    "ตั้งครรภ์",
+    "pregnancy",
+    "period"
+   ]
+  },
+  {
+   "id": "medical-lab",
+   "th": "แล็บตรวจสุขภาพ",
+   "en": "Medical lab",
+   "group": "Health & wellness",
+   "direction": "calm-utility",
+   "words": [
+    "precise",
+    "calm"
+   ],
+   "seed": "#2b6c8f",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "results without reference ranges",
+    "color-only normal/abnormal"
+   ],
+   "aliases": [
+    "ตรวจเลือด",
+    "lab"
+   ]
+  },
+  {
+   "id": "optical",
+   "th": "ร้านแว่นตา",
+   "en": "Optical shop",
+   "group": "Health & wellness",
+   "direction": "premium-restrained",
+   "words": [
+    "precise",
+    "stylish"
+   ],
+   "seed": "#34495e",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "try-on tool with no fallback",
+    "low-contrast thin type"
+   ],
+   "aliases": [
+    "แว่น",
+    "eyewear"
+   ]
+  },
+  {
+   "id": "aesthetic-clinic",
+   "th": "คลินิกเสริมความงาม",
+   "en": "Aesthetic clinic",
+   "group": "Health & wellness",
+   "direction": "premium-restrained",
+   "words": [
+    "refined",
+    "discreet"
+   ],
+   "seed": "#a07c68",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "before/after claims without disclaimer",
+    "pushy countdown offers"
+   ],
+   "aliases": [
+    "ศัลยกรรม",
+    "botox"
+   ]
+  },
+  {
+   "id": "salon",
+   "th": "ร้านทำผม",
+   "en": "Hair salon",
+   "group": "Beauty & personal care",
+   "direction": "friendly-consumer",
+   "words": [
+    "stylish",
+    "welcoming"
+   ],
+   "seed": "#b05c7e",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "stylist profiles with no prices",
+    "booking that needs a phone call"
+   ],
+   "aliases": [
+    "ซาลอน",
+    "hair"
+   ]
+  },
+  {
+   "id": "barber",
+   "th": "ร้านตัดผมชาย",
+   "en": "Barbershop",
+   "group": "Beauty & personal care",
+   "direction": "bold-youthful",
+   "words": [
+    "sharp",
+    "local"
+   ],
+   "seed": "#3b3b3b",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "fake vintage grunge overload",
+    "no walk-in wait times"
+   ],
+   "aliases": [
+    "barber"
+   ]
+  },
+  {
+   "id": "nail",
+   "th": "ร้านทำเล็บ",
+   "en": "Nail studio",
+   "group": "Beauty & personal care",
+   "direction": "friendly-consumer",
+   "words": [
+    "playful",
+    "polished"
+   ],
+   "seed": "#d36a8e",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "gallery without size or price info",
+    "booking with no duration"
+   ],
+   "aliases": [
+    "เล็บ"
+   ]
+  },
+  {
+   "id": "tattoo",
+   "th": "ร้านสัก",
+   "en": "Tattoo studio",
+   "group": "Beauty & personal care",
+   "direction": "bold-youthful",
+   "words": [
+    "bold",
+    "personal"
+   ],
+   "seed": "#8c2f2f",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "aftercare and age info missing",
+    "artist portfolios cropped"
+   ],
+   "aliases": [
+    "สัก"
+   ]
+  },
+  {
+   "id": "cosmetics",
+   "th": "เครื่องสำอาง",
+   "en": "Cosmetics e-commerce",
+   "group": "Beauty & personal care",
+   "direction": "friendly-consumer",
+   "words": [
+    "vivid",
+    "inclusive"
+   ],
+   "seed": "#c2477f",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "shade swatches without names",
+    "filters hidden on mobile"
+   ],
+   "aliases": [
+    "makeup",
+    "beauty",
+    "ecommerce"
+   ]
+  },
+  {
+   "id": "skincare",
+   "th": "สกินแคร์",
+   "en": "Skincare brand",
+   "group": "Beauty & personal care",
+   "direction": "premium-restrained",
+   "words": [
+    "clean",
+    "credible"
+   ],
+   "seed": "#8fb3a3",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "miracle claims",
+    "ingredient lists in tiny type"
+   ],
+   "aliases": [
+    "ผิว",
+    "serum"
+   ]
+  },
+  {
+   "id": "perfume",
+   "th": "น้ำหอม",
+   "en": "Fragrance",
+   "group": "Beauty & personal care",
+   "direction": "premium-restrained",
+   "words": [
+    "elegant",
+    "sensory"
+   ],
+   "seed": "#6e4b6b",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "notes described only by color",
+    "gold gradients"
+   ],
+   "aliases": [
+    "fragrance"
+   ]
+  },
+  {
+   "id": "beauty-marketplace",
+   "th": "แพลตฟอร์มจองความงาม",
+   "en": "Beauty booking marketplace",
+   "group": "Beauty & personal care",
+   "direction": "friendly-consumer",
+   "words": [
+    "easy",
+    "trustworthy"
+   ],
+   "seed": "#c25b7a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "reviews without dates",
+    "availability that disagrees with checkout"
+   ],
+   "aliases": [
+    "จองคิวความงาม"
+   ]
+  },
+  {
+   "id": "restaurant",
+   "th": "ร้านอาหาร",
+   "en": "Restaurant",
+   "group": "Food & drink",
+   "direction": "friendly-consumer",
+   "words": [
+    "appetizing",
+    "warm"
+   ],
+   "seed": "#c2542d",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "menu as a flat image",
+    "photos without prices"
+   ],
+   "aliases": [
+    "เมนู",
+    "ร้านข้าว"
+   ]
+  },
+  {
+   "id": "fine-dining",
+   "th": "ร้านอาหารระดับสูง",
+   "en": "Fine dining",
+   "group": "Food & drink",
+   "direction": "premium-restrained",
+   "words": [
+    "refined",
+    "quiet"
+   ],
+   "seed": "#3d2b2b",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "reservation hidden below the fold",
+    "thin gray text"
+   ],
+   "aliases": [
+    "fine dining"
+   ]
+  },
+  {
+   "id": "cafe",
+   "th": "คาเฟ่",
+   "en": "Cafe",
+   "group": "Food & drink",
+   "direction": "friendly-consumer",
+   "words": [
+    "cozy",
+    "local"
+   ],
+   "seed": "#8b5e3c",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "menu only on social media",
+    "low-contrast pastel overlays"
+   ],
+   "aliases": [
+    "coffee",
+    "กาแฟ"
+   ]
+  },
+  {
+   "id": "street-food",
+   "th": "อาหารริมทาง",
+   "en": "Street food / food stall",
+   "group": "Food & drink",
+   "direction": "bold-youthful",
+   "words": [
+    "lively",
+    "honest"
+   ],
+   "seed": "#e0832b",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "heavy hero video on slow data",
+    "ordering that needs an account"
+   ],
+   "aliases": [
+    "แผงลอย"
+   ]
+  },
+  {
+   "id": "food-delivery",
+   "th": "สั่งอาหารเดลิเวอรี",
+   "en": "Food delivery app",
+   "group": "Food & drink",
+   "direction": "friendly-consumer",
+   "words": [
+    "fast",
+    "appetizing"
+   ],
+   "seed": "#e0412b",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "fees shown only at the last step",
+    "tiny add-to-cart targets"
+   ],
+   "aliases": [
+    "delivery",
+    "สั่งอาหาร"
+   ]
+  },
+  {
+   "id": "bakery",
+   "th": "เบเกอรี่",
+   "en": "Bakery",
+   "group": "Food & drink",
+   "direction": "friendly-consumer",
+   "words": [
+    "warm",
+    "handmade"
+   ],
+   "seed": "#c58a4a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "stock-photo bread",
+    "preorder cutoff unclear"
+   ],
+   "aliases": [
+    "ขนม",
+    "cake"
+   ]
+  },
+  {
+   "id": "bar",
+   "th": "บาร์",
+   "en": "Bar / nightlife",
+   "group": "Food & drink",
+   "direction": "bold-youthful",
+   "words": [
+    "moody",
+    "social"
+   ],
+   "seed": "#5b3fa0",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "age gate that blocks adults from basic info",
+    "neon text failing contrast"
+   ],
+   "aliases": [
+    "pub",
+    "ผับ"
+   ]
+  },
+  {
+   "id": "brewery",
+   "th": "คราฟต์เบียร์",
+   "en": "Craft beer / brewery",
+   "group": "Food & drink",
+   "direction": "bold-youthful",
+   "words": [
+    "crafted",
+    "local"
+   ],
+   "seed": "#a8691f",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "alcohol advertising rules not checked with legal",
+    "busy label textures behind text"
+   ],
+   "aliases": [
+    "เบียร์"
+   ]
+  },
+  {
+   "id": "grocery",
+   "th": "ซูเปอร์มาร์เก็ต",
+   "en": "Grocery e-commerce",
+   "group": "Food & drink",
+   "direction": "calm-utility",
+   "words": [
+    "efficient",
+    "fresh"
+   ],
+   "seed": "#3a9a4a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "no substitution choice",
+    "unit price hidden"
+   ],
+   "aliases": [
+    "supermarket",
+    "ของสด"
+   ]
+  },
+  {
+   "id": "meal-kit",
+   "th": "ชุดอาหาร",
+   "en": "Meal kit / subscription box",
+   "group": "Food & drink",
+   "direction": "friendly-consumer",
+   "words": [
+    "fresh",
+    "easy"
+   ],
+   "seed": "#e07a2b",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "hard-to-cancel subscription",
+    "skip-week buried"
+   ],
+   "aliases": [
+    "subscription"
+   ]
+  },
+  {
+   "id": "catering",
+   "th": "จัดเลี้ยง",
+   "en": "Catering",
+   "group": "Food & drink",
+   "direction": "friendly-consumer",
+   "words": [
+    "reliable",
+    "warm"
+   ],
+   "seed": "#b8553a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "quote form without date and headcount",
+    "menu photos without portion size"
+   ],
+   "aliases": [
+    "งานเลี้ยง"
+   ]
+  },
+  {
+   "id": "tea-shop",
+   "th": "ร้านชา",
+   "en": "Tea shop",
+   "group": "Food & drink",
+   "direction": "premium-restrained",
+   "words": [
+    "calm",
+    "crafted"
+   ],
+   "seed": "#6a8a4f",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "origin story with no product info",
+    "over-decorated type"
+   ],
+   "aliases": [
+    "ชา"
+   ]
+  },
+  {
+   "id": "juice-bar",
+   "th": "น้ำผลไม้",
+   "en": "Juice / smoothie bar",
+   "group": "Food & drink",
+   "direction": "bold-youthful",
+   "words": [
+    "fresh",
+    "upbeat"
+   ],
+   "seed": "#f08a24",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "sugar content hidden",
+    "neon gradient fills"
+   ],
+   "aliases": [
+    "smoothie"
+   ]
+  },
+  {
+   "id": "farmers-market",
+   "th": "ตลาดเกษตร",
+   "en": "Farmers market / local produce",
+   "group": "Food & drink",
+   "direction": "friendly-consumer",
+   "words": [
+    "fresh",
+    "honest"
+   ],
+   "seed": "#5b8f3c",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "farm photos with no price list",
+    "delivery area unclear"
+   ],
+   "aliases": [
+    "ตลาดสด",
+    "ผักผลไม้"
+   ]
+  },
+  {
+   "id": "fashion",
+   "th": "แฟชั่น",
+   "en": "Fashion retail",
+   "group": "Retail & e-commerce",
+   "direction": "premium-restrained",
+   "words": [
+    "stylish",
+    "confident"
+   ],
+   "seed": "#222222",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "size guide missing",
+    "gray-on-gray product details"
+   ],
+   "aliases": [
+    "เสื้อผ้า",
+    "apparel",
+    "ecommerce"
+   ]
+  },
+  {
+   "id": "luxury",
+   "th": "สินค้าหรู",
+   "en": "Luxury goods",
+   "group": "Retail & e-commerce",
+   "direction": "premium-restrained",
+   "words": [
+    "elegant",
+    "restrained"
+   ],
+   "seed": "#3c2f2f",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "gold gradient text",
+    "infinite scroll with no filter"
+   ],
+   "aliases": [
+    "luxury"
+   ]
+  },
+  {
+   "id": "streetwear",
+   "th": "สตรีทแวร์",
+   "en": "Streetwear / drops",
+   "group": "Retail & e-commerce",
+   "direction": "bold-youthful",
+   "words": [
+    "bold",
+    "scarce"
+   ],
+   "seed": "#d0b020",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "drop countdown without queue rules",
+    "low-contrast overlays"
+   ],
+   "aliases": [
+    "sneaker"
+   ]
+  },
+  {
+   "id": "electronics",
+   "th": "อุปกรณ์อิเล็กทรอนิกส์",
+   "en": "Consumer electronics",
+   "group": "Retail & e-commerce",
+   "direction": "technical-precise",
+   "words": [
+    "precise",
+    "modern"
+   ],
+   "seed": "#2f5fd0",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "spec tables as images",
+    "comparison hidden on mobile"
+   ],
+   "aliases": [
+    "gadget",
+    "มือถือ",
+    "ecommerce"
+   ]
+  },
+  {
+   "id": "furniture",
+   "th": "เฟอร์นิเจอร์",
+   "en": "Furniture",
+   "group": "Retail & e-commerce",
+   "direction": "editorial-content",
+   "words": [
+    "calm",
+    "tactile"
+   ],
+   "seed": "#8a6f55",
+   "fonts": {
+    "ui": "Noto Sans Thai",
+    "body": "Sarabun"
+   },
+   "avoid": [
+    "dimensions missing",
+    "AR viewer with no fallback"
+   ],
+   "aliases": [
+    "home decor",
+    "ecommerce"
+   ]
+  },
+  {
+   "id": "marketplace",
+   "th": "มาร์เก็ตเพลส",
+   "en": "Online marketplace",
+   "group": "Retail & e-commerce",
+   "direction": "friendly-consumer",
+   "words": [
+    "busy",
+    "clear"
+   ],
+   "seed": "#e0572b",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "seller trust signals unreadable",
+    "endless banners above search"
+   ],
+   "aliases": [
+    "e-commerce",
+    "ช้อปปิ้ง",
+    "ecommerce",
+    "online shop"
+   ]
+  },
+  {
+   "id": "thrift",
+   "th": "มือสอง",
+   "en": "Second-hand / resale",
+   "group": "Retail & e-commerce",
+   "direction": "friendly-consumer",
+   "words": [
+    "honest",
+    "thrifty"
+   ],
+   "seed": "#4f8f6f",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "condition grading unclear",
+    "photos too small to judge"
+   ],
+   "aliases": [
+    "secondhand"
+   ]
+  },
+  {
+   "id": "bookstore",
+   "th": "ร้านหนังสือ",
+   "en": "Bookstore",
+   "group": "Retail & e-commerce",
+   "direction": "editorial-content",
+   "words": [
+    "literate",
+    "warm"
+   ],
+   "seed": "#6b4a3a",
+   "fonts": {
+    "ui": "Noto Sans Thai",
+    "body": "Sarabun"
+   },
+   "avoid": [
+    "cover grid with no author",
+    "tiny metadata"
+   ],
+   "aliases": [
+    "หนังสือ"
+   ]
+  },
+  {
+   "id": "toy-store",
+   "th": "ของเล่น",
+   "en": "Toy store",
+   "group": "Retail & e-commerce",
+   "direction": "bold-youthful",
+   "words": [
+    "playful",
+    "safe"
+   ],
+   "seed": "#e0482f",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "age ratings missing",
+    "autoplay sound"
+   ],
+   "aliases": [
+    "toys"
+   ]
+  },
+  {
+   "id": "sports-gear",
+   "th": "อุปกรณ์กีฬา",
+   "en": "Sports equipment",
+   "group": "Retail & e-commerce",
+   "direction": "bold-youthful",
+   "words": [
+    "active",
+    "capable"
+   ],
+   "seed": "#1f7ae0",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "size charts missing",
+    "filters hidden on phone"
+   ],
+   "aliases": [
+    "กีฬา"
+   ]
+  },
+  {
+   "id": "jewelry",
+   "th": "เครื่องประดับ",
+   "en": "Jewelry",
+   "group": "Retail & e-commerce",
+   "direction": "premium-restrained",
+   "words": [
+    "precise",
+    "precious"
+   ],
+   "seed": "#7a5c3a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "zoom that blurs",
+    "price hidden until contact"
+   ],
+   "aliases": [
+    "ทอง",
+    "gold"
+   ]
+  },
+  {
+   "id": "florist",
+   "th": "ร้านดอกไม้",
+   "en": "Florist",
+   "group": "Retail & e-commerce",
+   "direction": "friendly-consumer",
+   "words": [
+    "fresh",
+    "thoughtful"
+   ],
+   "seed": "#d0607f",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "delivery time unclear",
+    "card message limit hidden"
+   ],
+   "aliases": [
+    "ดอกไม้",
+    "flowers"
+   ]
+  },
+  {
+   "id": "pet-shop",
+   "th": "ร้านสัตว์เลี้ยง",
+   "en": "Pet store",
+   "group": "Retail & e-commerce",
+   "direction": "friendly-consumer",
+   "words": [
+    "friendly",
+    "caring"
+   ],
+   "seed": "#e0872b",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "food filters missing by pet size",
+    "cartoon clutter"
+   ],
+   "aliases": [
+    "pet food",
+    "ecommerce"
+   ]
+  },
+  {
+   "id": "hardware-diy",
+   "th": "ร้านฮาร์ดแวร์",
+   "en": "Hardware / DIY",
+   "group": "Retail & e-commerce",
+   "direction": "calm-utility",
+   "words": [
+    "practical",
+    "direct"
+   ],
+   "seed": "#c26a1a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "spec filters missing",
+    "stock per branch hidden"
+   ],
+   "aliases": [
+    "วัสดุก่อสร้าง",
+    "ecommerce"
+   ]
+  },
+  {
+   "id": "auto-parts",
+   "th": "อะไหล่รถยนต์",
+   "en": "Auto parts",
+   "group": "Retail & e-commerce",
+   "direction": "technical-precise",
+   "words": [
+    "exact",
+    "practical"
+   ],
+   "seed": "#c23a2a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "no vehicle-fit check",
+    "part numbers in images"
+   ],
+   "aliases": [
+    "รถยนต์"
+   ]
+  },
+  {
+   "id": "outdoor-gear",
+   "th": "อุปกรณ์แคมป์",
+   "en": "Outdoor / camping gear",
+   "group": "Retail & e-commerce",
+   "direction": "bold-youthful",
+   "words": [
+    "rugged",
+    "adventurous"
+   ],
+   "seed": "#4a7a3a",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "weight and size data missing",
+    "heavy parallax on mobile"
+   ],
+   "aliases": [
+    "camping"
+   ]
+  },
+  {
+   "id": "craft-supplies",
+   "th": "อุปกรณ์งานฝีมือ",
+   "en": "Craft & art supplies",
+   "group": "Retail & e-commerce",
+   "direction": "friendly-consumer",
+   "words": [
+    "creative",
+    "tidy"
+   ],
+   "seed": "#d0602f",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "color swatches without names",
+    "overcrowded grid"
+   ],
+   "aliases": [
+    "ศิลปะ"
+   ]
+  },
+  {
+   "id": "stationery",
+   "th": "เครื่องเขียน",
+   "en": "Stationery",
+   "group": "Retail & e-commerce",
+   "direction": "editorial-content",
+   "words": [
+    "neat",
+    "light"
+   ],
+   "seed": "#2f6fb0",
+   "fonts": {
+    "ui": "Noto Sans Thai",
+    "body": "Sarabun"
+   },
+   "avoid": [
+    "thin low-contrast type",
+    "variants without a clear selected state"
+   ],
+   "aliases": []
+  },
+  {
+   "id": "bank",
+   "th": "ธนาคาร",
+   "en": "Retail bank",
+   "group": "Finance & insurance",
+   "direction": "calm-utility",
+   "words": [
+    "trustworthy",
+    "clear"
+   ],
+   "seed": "#0f5fa8",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "AI purple/pink gradients",
+    "security prompts that look like phishing"
+   ],
+   "aliases": [
+    "banking",
+    "ออมทรัพย์",
+    "fintech"
+   ]
+  },
+  {
+   "id": "mobile-wallet",
+   "th": "วอลเล็ต",
+   "en": "Mobile wallet / payments",
+   "group": "Finance & insurance",
+   "direction": "friendly-consumer",
+   "words": [
+    "fast",
+    "secure"
+   ],
+   "seed": "#1c9a6a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "amount fields without separators",
+    "confirm screens without the recipient name"
+   ],
+   "aliases": [
+    "พร้อมเพย์",
+    "payment",
+    "fintech"
+   ]
+  },
+  {
+   "id": "investing",
+   "th": "ลงทุน",
+   "en": "Investing app",
+   "group": "Finance & insurance",
+   "direction": "technical-precise",
+   "words": [
+    "precise",
+    "calm"
+   ],
+   "seed": "#1f4fa0",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "red/green only for gains and losses",
+    "urgency pressure to trade"
+   ],
+   "aliases": [
+    "หุ้น",
+    "stocks",
+    "fintech"
+   ]
+  },
+  {
+   "id": "crypto",
+   "th": "คริปโต",
+   "en": "Crypto exchange",
+   "group": "Finance & insurance",
+   "direction": "technical-precise",
+   "words": [
+    "precise",
+    "vigilant"
+   ],
+   "seed": "#e0a31f",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "neon on black failing contrast",
+    "hype copy and countdowns"
+   ],
+   "aliases": [
+    "bitcoin",
+    "fintech"
+   ]
+  },
+  {
+   "id": "insurance",
+   "th": "ประกันภัย",
+   "en": "Insurance",
+   "group": "Finance & insurance",
+   "direction": "calm-utility",
+   "words": [
+    "reassuring",
+    "plain"
+   ],
+   "seed": "#2a6a9a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "legal text as one wall",
+    "claim status hidden"
+   ],
+   "aliases": [
+    "ประกัน"
+   ]
+  },
+  {
+   "id": "accounting-sw",
+   "th": "โปรแกรมบัญชี",
+   "en": "Accounting software",
+   "group": "Finance & insurance",
+   "direction": "calm-utility",
+   "words": [
+    "exact",
+    "calm"
+   ],
+   "seed": "#2f6f6a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "decimal alignment ignored",
+    "destructive actions without undo"
+   ],
+   "aliases": [
+    "บัญชี"
+   ]
+  },
+  {
+   "id": "lending",
+   "th": "สินเชื่อ",
+   "en": "Loans / lending",
+   "group": "Finance & insurance",
+   "direction": "calm-utility",
+   "words": [
+    "plain",
+    "honest"
+   ],
+   "seed": "#2f7a5a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "rates and fees shown last",
+    "dark-pattern consent"
+   ],
+   "aliases": [
+    "loan",
+    "ผ่อน",
+    "fintech"
+   ]
+  },
+  {
+   "id": "tax",
+   "th": "ภาษี",
+   "en": "Tax filing",
+   "group": "Finance & insurance",
+   "direction": "calm-utility",
+   "words": [
+    "clear",
+    "patient"
+   ],
+   "seed": "#33689a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "jargon without explanations",
+    "progress lost on timeout"
+   ],
+   "aliases": [
+    "ภาษีเงินได้"
+   ]
+  },
+  {
+   "id": "crowdfunding",
+   "th": "ระดมทุน",
+   "en": "Crowdfunding",
+   "group": "Finance & insurance",
+   "direction": "friendly-consumer",
+   "words": [
+    "hopeful",
+    "transparent"
+   ],
+   "seed": "#e0572b",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "progress bars with no deadline",
+    "vague fund use"
+   ],
+   "aliases": [
+    "donation"
+   ]
+  },
+  {
+   "id": "savings-coop",
+   "th": "สหกรณ์ออมทรัพย์",
+   "en": "Savings co-op",
+   "group": "Finance & insurance",
+   "direction": "calm-utility",
+   "words": [
+    "reliable",
+    "plain"
+   ],
+   "seed": "#2a7a5f",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "member numbers unreadable",
+    "PDF-only statements"
+   ],
+   "aliases": [
+    "สหกรณ์"
+   ]
+  },
+  {
+   "id": "wealth",
+   "th": "บริหารความมั่งคั่ง",
+   "en": "Wealth management",
+   "group": "Finance & insurance",
+   "direction": "premium-restrained",
+   "words": [
+    "discreet",
+    "assured"
+   ],
+   "seed": "#2b3a55",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "chart-first complexity for beginners",
+    "gold accents everywhere"
+   ],
+   "aliases": [
+    "private banking"
+   ]
+  },
+  {
+   "id": "remittance",
+   "th": "โอนเงินต่างประเทศ",
+   "en": "Money transfer",
+   "group": "Finance & insurance",
+   "direction": "friendly-consumer",
+   "words": [
+    "simple",
+    "transparent"
+   ],
+   "seed": "#1c8a9a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "exchange rate and fee hidden",
+    "ambiguous arrival time"
+   ],
+   "aliases": [
+    "โอนเงิน",
+    "fintech"
+   ]
+  },
+  {
+   "id": "bnpl",
+   "th": "ผ่อนจ่าย",
+   "en": "Buy now pay later",
+   "group": "Finance & insurance",
+   "direction": "friendly-consumer",
+   "words": [
+    "friendly",
+    "clear"
+   ],
+   "seed": "#e0572b",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "total cost not shown",
+    "playful tone about debt"
+   ],
+   "aliases": [
+    "installment",
+    "fintech"
+   ]
+  },
+  {
+   "id": "payments-api",
+   "th": "API ชำระเงิน",
+   "en": "Payments API / developer",
+   "group": "Finance & insurance",
+   "direction": "technical-precise",
+   "words": [
+    "precise",
+    "calm"
+   ],
+   "seed": "#4f46e5",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "code samples as images",
+    "keys shown without mask and copy"
+   ],
+   "aliases": [
+    "payment gateway",
+    "fintech"
+   ]
+  },
+  {
+   "id": "personal-finance",
+   "th": "วางแผนการเงิน",
+   "en": "Personal finance / budgeting",
+   "group": "Finance & insurance",
+   "direction": "friendly-consumer",
+   "words": [
+    "clear",
+    "encouraging"
+   ],
+   "seed": "#2a8a6a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "shaming overspend colors",
+    "category colors that fail contrast"
+   ],
+   "aliases": [
+    "budget",
+    "รายรับรายจ่าย",
+    "fintech",
+    "mobile app"
+   ]
+  },
+  {
+   "id": "hotel",
+   "th": "โรงแรม",
+   "en": "Hotel",
+   "group": "Travel & hospitality",
+   "direction": "premium-restrained",
+   "words": [
+    "welcoming",
+    "refined"
+   ],
+   "seed": "#5b4a3a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "taxes shown late in the price",
+    "room photos with no captions"
+   ],
+   "aliases": [
+    "hotel"
+   ]
+  },
+  {
+   "id": "resort",
+   "th": "รีสอร์ท",
+   "en": "Resort",
+   "group": "Travel & hospitality",
+   "direction": "premium-restrained",
+   "words": [
+    "relaxed",
+    "premium"
+   ],
+   "seed": "#2a8a8f",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "autoplay hero video on mobile data",
+    "hard-to-use date picker"
+   ],
+   "aliases": [
+    "resort"
+   ]
+  },
+  {
+   "id": "hostel",
+   "th": "โฮสเทล",
+   "en": "Hostel",
+   "group": "Travel & hospitality",
+   "direction": "bold-youthful",
+   "words": [
+    "social",
+    "thrifty"
+   ],
+   "seed": "#e0702a",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "dorm vs private unclear",
+    "house rules buried"
+   ],
+   "aliases": [
+    "backpacker"
+   ]
+  },
+  {
+   "id": "homestay",
+   "th": "โฮมสเตย์",
+   "en": "Homestay / vacation rental",
+   "group": "Travel & hospitality",
+   "direction": "friendly-consumer",
+   "words": [
+    "homey",
+    "honest"
+   ],
+   "seed": "#c07a4a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "house rules missing",
+    "map pin revealed only after booking"
+   ],
+   "aliases": [
+    "vacation rental"
+   ]
+  },
+  {
+   "id": "airline",
+   "th": "สายการบิน",
+   "en": "Airline",
+   "group": "Travel & hospitality",
+   "direction": "calm-utility",
+   "words": [
+    "clear",
+    "dependable"
+   ],
+   "seed": "#1f4fa0",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "add-on upsell blocking check-in",
+    "fare differences hidden"
+   ],
+   "aliases": [
+    "flight",
+    "ตั๋วเครื่องบิน"
+   ]
+  },
+  {
+   "id": "travel-agency",
+   "th": "ตัวแทนท่องเที่ยว",
+   "en": "Travel agency",
+   "group": "Travel & hospitality",
+   "direction": "friendly-consumer",
+   "words": [
+    "inspiring",
+    "trustworthy"
+   ],
+   "seed": "#2a8ac0",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "itinerary as an image",
+    "price per person vs total unclear"
+   ],
+   "aliases": [
+    "ทัวร์"
+   ]
+  },
+  {
+   "id": "car-rental",
+   "th": "เช่ารถ",
+   "en": "Car rental",
+   "group": "Travel & hospitality",
+   "direction": "calm-utility",
+   "words": [
+    "clear",
+    "fast"
+   ],
+   "seed": "#d0572a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "deposit hidden",
+    "insurance options hard to compare"
+   ],
+   "aliases": [
+    "rent a car"
+   ]
+  },
+  {
+   "id": "tour-activities",
+   "th": "กิจกรรมท่องเที่ยว",
+   "en": "Tours & activities",
+   "group": "Travel & hospitality",
+   "direction": "friendly-consumer",
+   "words": [
+    "adventurous",
+    "clear"
+   ],
+   "seed": "#1a9a8a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "duration and meeting point missing",
+    "cancellation policy buried"
+   ],
+   "aliases": [
+    "activities"
+   ]
+  },
+  {
+   "id": "theme-park",
+   "th": "สวนสนุก",
+   "en": "Theme park",
+   "group": "Travel & hospitality",
+   "direction": "bold-youthful",
+   "words": [
+    "joyful",
+    "bright"
+   ],
+   "seed": "#e0402a",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "ticket types confusing",
+    "queue info missing"
+   ],
+   "aliases": [
+    "amusement"
+   ]
+  },
+  {
+   "id": "campsite",
+   "th": "จองแคมป์",
+   "en": "Campsite booking",
+   "group": "Travel & hospitality",
+   "direction": "friendly-consumer",
+   "words": [
+    "natural",
+    "practical"
+   ],
+   "seed": "#4a8a3a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "site map missing",
+    "facility icons without text"
+   ],
+   "aliases": [
+    "แคมป์"
+   ]
+  },
+  {
+   "id": "event-ticketing",
+   "th": "ซื้อบัตรคอนเสิร์ต",
+   "en": "Event ticketing",
+   "group": "Travel & hospitality",
+   "direction": "bold-youthful",
+   "words": [
+    "exciting",
+    "fair"
+   ],
+   "seed": "#c02a7a",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "seat map unreadable on phone",
+    "fees at the last step"
+   ],
+   "aliases": [
+    "concert",
+    "บัตร"
+   ]
+  },
+  {
+   "id": "visa-services",
+   "th": "บริการวีซ่า",
+   "en": "Visa / document services",
+   "group": "Travel & hospitality",
+   "direction": "calm-utility",
+   "words": [
+    "clear",
+    "reassuring"
+   ],
+   "seed": "#2f6f9f",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "requirement lists without dates",
+    "uploads that fail silently"
+   ],
+   "aliases": [
+    "วีซ่า",
+    "passport"
+   ]
+  },
+  {
+   "id": "bus-ferry",
+   "th": "ตั๋วรถทัวร์",
+   "en": "Bus / ferry ticketing",
+   "group": "Travel & hospitality",
+   "direction": "calm-utility",
+   "words": [
+    "clear",
+    "practical"
+   ],
+   "seed": "#2a6aa8",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "seat selection without a legend",
+    "time zones unclear"
+   ],
+   "aliases": [
+    "รถทัวร์",
+    "เรือ"
+   ]
+  },
+  {
+   "id": "school",
+   "th": "โรงเรียน",
+   "en": "School website",
+   "group": "Education",
+   "direction": "calm-utility",
+   "words": [
+    "friendly",
+    "orderly"
+   ],
+   "seed": "#2a6aa8",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "event photos only",
+    "contact info missing"
+   ],
+   "aliases": [
+    "โรงเรียน"
+   ]
+  },
+  {
+   "id": "university",
+   "th": "มหาวิทยาลัย",
+   "en": "University",
+   "group": "Education",
+   "direction": "editorial-content",
+   "words": [
+    "credible",
+    "welcoming"
+   ],
+   "seed": "#7a2a3a",
+   "fonts": {
+    "ui": "Noto Sans Thai",
+    "body": "Sarabun"
+   },
+   "avoid": [
+    "program pages with no fees",
+    "PDF-only forms"
+   ],
+   "aliases": [
+    "มหาลัย"
+   ]
+  },
+  {
+   "id": "language-school",
+   "th": "โรงเรียนสอนภาษา",
+   "en": "Language school",
+   "group": "Education",
+   "direction": "friendly-consumer",
+   "words": [
+    "encouraging",
+    "clear"
+   ],
+   "seed": "#2a9a7a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "level test result without a next step",
+    "flag icons for languages"
+   ],
+   "aliases": [
+    "ภาษาอังกฤษ",
+    "english"
+   ]
+  },
+  {
+   "id": "online-courses",
+   "th": "คอร์สออนไลน์",
+   "en": "Online course platform",
+   "group": "Education",
+   "direction": "friendly-consumer",
+   "words": [
+    "motivating",
+    "clear"
+   ],
+   "seed": "#5b4fd0",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "progress hidden",
+    "video-only lessons with no transcript"
+   ],
+   "aliases": [
+    "elearning"
+   ]
+  },
+  {
+   "id": "kids-learning",
+   "th": "แอปเด็กเรียนรู้",
+   "en": "Kids learning app",
+   "group": "Education",
+   "direction": "bold-youthful",
+   "words": [
+    "playful",
+    "safe"
+   ],
+   "seed": "#f0902a",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "ads or external links for kids",
+    "tiny tap targets"
+   ],
+   "aliases": [
+    "เด็ก",
+    "mobile app"
+   ]
+  },
+  {
+   "id": "tutoring",
+   "th": "กวดวิชา",
+   "en": "Tutoring / exam prep",
+   "group": "Education",
+   "direction": "friendly-consumer",
+   "words": [
+    "focused",
+    "encouraging"
+   ],
+   "seed": "#2a7ac0",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "score shaming",
+    "timetable as an image"
+   ],
+   "aliases": [
+    "ติว",
+    "สอบ"
+   ]
+  },
+  {
+   "id": "corporate-training",
+   "th": "อบรมองค์กร",
+   "en": "Corporate training",
+   "group": "Education",
+   "direction": "calm-utility",
+   "words": [
+    "credible",
+    "practical"
+   ],
+   "seed": "#2f5f8f",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "certificate shown before completion",
+    "long unskippable videos"
+   ],
+   "aliases": [
+    "training"
+   ]
+  },
+  {
+   "id": "library",
+   "th": "ห้องสมุด",
+   "en": "Library",
+   "group": "Education",
+   "direction": "editorial-content",
+   "words": [
+    "calm",
+    "orderly"
+   ],
+   "seed": "#5a6a3a",
+   "fonts": {
+    "ui": "Noto Sans Thai",
+    "body": "Sarabun"
+   },
+   "avoid": [
+    "catalog search with no filters",
+    "login wall for browsing"
+   ],
+   "aliases": [
+    "library"
+   ]
+  },
+  {
+   "id": "driving-school",
+   "th": "โรงเรียนสอนขับรถ",
+   "en": "Driving school",
+   "group": "Education",
+   "direction": "calm-utility",
+   "words": [
+    "reassuring",
+    "direct"
+   ],
+   "seed": "#2a8a5a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "schedule as an image",
+    "pricing hidden"
+   ],
+   "aliases": [
+    "ใบขับขี่"
+   ]
+  },
+  {
+   "id": "music-school",
+   "th": "โรงเรียนดนตรี",
+   "en": "Music school",
+   "group": "Education",
+   "direction": "friendly-consumer",
+   "words": [
+    "expressive",
+    "warm"
+   ],
+   "seed": "#7a3a8a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "trial class hidden",
+    "instrument filters missing"
+   ],
+   "aliases": [
+    "ดนตรี"
+   ]
+  },
+  {
+   "id": "coding-bootcamp",
+   "th": "โรงเรียนสอนเขียนโปรแกรม",
+   "en": "Coding bootcamp",
+   "group": "Education",
+   "direction": "technical-precise",
+   "words": [
+    "capable",
+    "honest"
+   ],
+   "seed": "#4f46e5",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "placement claims without data",
+    "neon on dark text failing contrast"
+   ],
+   "aliases": [
+    "bootcamp"
+   ]
+  },
+  {
+   "id": "parent-portal",
+   "th": "พอร์ทัลผู้ปกครอง",
+   "en": "School parent portal",
+   "group": "Education",
+   "direction": "calm-utility",
+   "words": [
+    "clear",
+    "calm"
+   ],
+   "seed": "#2a7a8a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "announcements without dates",
+    "grades without context"
+   ],
+   "aliases": [
+    "parent"
+   ]
+  },
+  {
+   "id": "real-estate-listings",
+   "th": "นายหน้าอสังหา",
+   "en": "Real estate listings",
+   "group": "Real estate & construction",
+   "direction": "friendly-consumer",
+   "words": [
+    "clear",
+    "local"
+   ],
+   "seed": "#2a6a9a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "photos without a floor plan",
+    "price without area unit"
+   ],
+   "aliases": [
+    "ขายบ้าน",
+    "listing"
+   ]
+  },
+  {
+   "id": "condo-developer",
+   "th": "โครงการคอนโด",
+   "en": "Condo developer",
+   "group": "Real estate & construction",
+   "direction": "premium-restrained",
+   "words": [
+    "aspirational",
+    "concrete"
+   ],
+   "seed": "#2f3f55",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "renders without disclaimers",
+    "unit availability hidden"
+   ],
+   "aliases": [
+    "คอนโด"
+   ]
+  },
+  {
+   "id": "rental-hub",
+   "th": "เช่าอสังหา",
+   "en": "Rental management",
+   "group": "Real estate & construction",
+   "direction": "calm-utility",
+   "words": [
+    "practical",
+    "exact"
+   ],
+   "seed": "#2a7a6a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "tables cut off at the card edge",
+    "actions hidden off-screen"
+   ],
+   "aliases": [
+    "เช่า",
+    "tenant"
+   ]
+  },
+  {
+   "id": "architect-studio",
+   "th": "สถาปนิก",
+   "en": "Architecture studio",
+   "group": "Real estate & construction",
+   "direction": "editorial-content",
+   "words": [
+    "quiet",
+    "precise"
+   ],
+   "seed": "#333333",
+   "fonts": {
+    "ui": "Noto Sans Thai",
+    "body": "Sarabun"
+   },
+   "avoid": [
+    "image-only portfolio with no project facts",
+    "slow full-screen sliders"
+   ],
+   "aliases": [
+    "สถาปัตย์"
+   ]
+  },
+  {
+   "id": "interior-design",
+   "th": "ออกแบบภายใน",
+   "en": "Interior design",
+   "group": "Real estate & construction",
+   "direction": "premium-restrained",
+   "words": [
+    "calm",
+    "tactile"
+   ],
+   "seed": "#9a7a5a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "before/after sliders with no captions",
+    "gray text on photos"
+   ],
+   "aliases": [
+    "ตกแต่ง"
+   ]
+  },
+  {
+   "id": "contractor",
+   "th": "ผู้รับเหมา",
+   "en": "Construction contractor",
+   "group": "Real estate & construction",
+   "direction": "calm-utility",
+   "words": [
+    "solid",
+    "direct"
+   ],
+   "seed": "#c27a1a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "portfolio without scope or budget range",
+    "quote form too long"
+   ],
+   "aliases": [
+    "รับเหมา"
+   ]
+  },
+  {
+   "id": "property-management",
+   "th": "นิติบุคคล",
+   "en": "Property management",
+   "group": "Real estate & construction",
+   "direction": "calm-utility",
+   "words": [
+    "reliable",
+    "plain"
+   ],
+   "seed": "#2a6a7a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "maintenance requests without status",
+    "payment records hidden"
+   ],
+   "aliases": [
+    "ค่าส่วนกลาง"
+   ]
+  },
+  {
+   "id": "coworking",
+   "th": "โคเวิร์กกิ้ง",
+   "en": "Coworking space",
+   "group": "Real estate & construction",
+   "direction": "friendly-consumer",
+   "words": [
+    "energetic",
+    "welcoming"
+   ],
+   "seed": "#e0572b",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "desk availability unclear",
+    "tour booking hidden"
+   ],
+   "aliases": [
+    "coworking"
+   ]
+  },
+  {
+   "id": "smart-home",
+   "th": "สมาร์ทโฮม",
+   "en": "Smart home",
+   "group": "Real estate & construction",
+   "direction": "technical-precise",
+   "words": [
+    "calm",
+    "capable"
+   ],
+   "seed": "#2f7fd0",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "controls without state",
+    "automation rules without undo"
+   ],
+   "aliases": [
+    "iot"
+   ]
+  },
+  {
+   "id": "home-services",
+   "th": "บริการซ่อมบ้าน",
+   "en": "Home services",
+   "group": "Real estate & construction",
+   "direction": "friendly-consumer",
+   "words": [
+    "reliable",
+    "clear"
+   ],
+   "seed": "#e07a2a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "price range missing",
+    "technician arrival window vague"
+   ],
+   "aliases": [
+    "ช่าง",
+    "ซ่อม"
+   ]
+  },
+  {
+   "id": "ride-hailing",
+   "th": "เรียกรถ",
+   "en": "Ride hailing",
+   "group": "Transport & logistics",
+   "direction": "calm-utility",
+   "words": [
+    "quick",
+    "safe"
+   ],
+   "seed": "#1c1c1c",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "fare estimate hidden",
+    "driver info too small"
+   ],
+   "aliases": [
+    "taxi",
+    "แท็กซี่"
+   ]
+  },
+  {
+   "id": "courier",
+   "th": "ขนส่งพัสดุ",
+   "en": "Courier / parcel",
+   "group": "Transport & logistics",
+   "direction": "calm-utility",
+   "words": [
+    "clear",
+    "fast"
+   ],
+   "seed": "#e0402a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "tracking states without times",
+    "cluttered map"
+   ],
+   "aliases": [
+    "พัสดุ",
+    "tracking"
+   ]
+  },
+  {
+   "id": "freight",
+   "th": "ขนส่งสินค้า",
+   "en": "Freight / logistics",
+   "group": "Transport & logistics",
+   "direction": "technical-precise",
+   "words": [
+    "exact",
+    "dependable"
+   ],
+   "seed": "#2a4f8f",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "shipment IDs unreadable",
+    "dense tables without sticky headers"
+   ],
+   "aliases": [
+    "logistics"
+   ]
+  },
+  {
+   "id": "fleet-erp",
+   "th": "ระบบจัดการรถ",
+   "en": "Fleet / shuttle management",
+   "group": "Transport & logistics",
+   "direction": "calm-utility",
+   "words": [
+    "exact",
+    "dependable"
+   ],
+   "seed": "#2a6a8a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "actions cut off in wide tables",
+    "status shown by color only"
+   ],
+   "aliases": [
+    "รถรับส่ง",
+    "fleet",
+    "erp"
+   ]
+  },
+  {
+   "id": "ev-charging",
+   "th": "สถานีชาร์จ EV",
+   "en": "EV charging",
+   "group": "Transport & logistics",
+   "direction": "technical-precise",
+   "words": [
+    "capable",
+    "clear"
+   ],
+   "seed": "#1a9a6a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "charger status stale or unlabeled",
+    "map pins without availability"
+   ],
+   "aliases": [
+    "ev"
+   ]
+  },
+  {
+   "id": "parking",
+   "th": "ที่จอดรถ",
+   "en": "Parking",
+   "group": "Transport & logistics",
+   "direction": "calm-utility",
+   "words": [
+    "quick",
+    "clear"
+   ],
+   "seed": "#2a6aa8",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "rate rules as one paragraph",
+    "ticket QR too small"
+   ],
+   "aliases": [
+    "จอดรถ"
+   ]
+  },
+  {
+   "id": "public-transit",
+   "th": "ขนส่งสาธารณะ",
+   "en": "Public transit",
+   "group": "Transport & logistics",
+   "direction": "calm-utility",
+   "words": [
+    "clear",
+    "universal"
+   ],
+   "seed": "#2a5fa8",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "route colors only",
+    "timetables as images"
+   ],
+   "aliases": [
+    "รถไฟฟ้า",
+    "bts"
+   ]
+  },
+  {
+   "id": "warehouse",
+   "th": "คลังสินค้า",
+   "en": "Warehouse management",
+   "group": "Transport & logistics",
+   "direction": "technical-precise",
+   "words": [
+    "fast",
+    "exact"
+   ],
+   "seed": "#2a6a5a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "tiny scan targets",
+    "modal dialogs blocking scanning"
+   ],
+   "aliases": [
+    "wms"
+   ]
+  },
+  {
+   "id": "shipment-tracking",
+   "th": "ติดตามพัสดุ",
+   "en": "Shipment tracking page",
+   "group": "Transport & logistics",
+   "direction": "calm-utility",
+   "words": [
+    "clear",
+    "reassuring"
+   ],
+   "seed": "#2a7ab0",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "status without timestamps",
+    "marketing banners above tracking"
+   ],
+   "aliases": [
+    "tracking page"
+   ]
+  },
+  {
+   "id": "motorcycle-taxi",
+   "th": "วินมอเตอร์ไซค์",
+   "en": "Motorcycle taxi",
+   "group": "Transport & logistics",
+   "direction": "calm-utility",
+   "words": [
+    "quick",
+    "friendly"
+   ],
+   "seed": "#e0742a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "fare unclear before booking",
+    "imprecise pin drop"
+   ],
+   "aliases": [
+    "วิน"
+   ]
+  },
+  {
+   "id": "driver-app",
+   "th": "แอปคนขับ",
+   "en": "Driver / field app",
+   "group": "Transport & logistics",
+   "direction": "calm-utility",
+   "words": [
+    "big",
+    "robust"
+   ],
+   "seed": "#2a6a8a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "small buttons for use while moving or with gloves",
+    "chains of modals"
+   ],
+   "aliases": [
+    "field app"
+   ]
+  },
+  {
+   "id": "inspection-maintenance",
+   "th": "ซ่อมบำรุงและตรวจสภาพ",
+   "en": "Maintenance & inspection",
+   "group": "Transport & logistics",
+   "direction": "technical-precise",
+   "words": [
+    "exact",
+    "auditable"
+   ],
+   "seed": "#3a4a5a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "free text where a picker fits",
+    "unsaved progress lost"
+   ],
+   "aliases": [
+    "inspection",
+    "aviation"
+   ]
+  },
+  {
+   "id": "crm",
+   "th": "ซีอาร์เอ็ม",
+   "en": "CRM",
+   "group": "B2B software",
+   "direction": "calm-utility",
+   "words": [
+    "efficient",
+    "clear"
+   ],
+   "seed": "#2f6fd0",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "dashboard of vanity charts",
+    "mandatory fields up front"
+   ],
+   "aliases": [
+    "sales",
+    "saas"
+   ]
+  },
+  {
+   "id": "erp",
+   "th": "ระบบ ERP",
+   "en": "ERP",
+   "group": "B2B software",
+   "direction": "calm-utility",
+   "words": [
+    "exact",
+    "steady"
+   ],
+   "seed": "#2a5a8a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "menus deeper than 3 levels",
+    "tables that cut off actions"
+   ],
+   "aliases": [
+    "erp",
+    "saas"
+   ]
+  },
+  {
+   "id": "hr-system",
+   "th": "ระบบ HR",
+   "en": "HR / payroll",
+   "group": "B2B software",
+   "direction": "calm-utility",
+   "words": [
+    "plain",
+    "fair"
+   ],
+   "seed": "#2a7a8a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "salary visible by default to the wrong roles",
+    "leave status by color only"
+   ],
+   "aliases": [
+    "เงินเดือน",
+    "hr",
+    "saas"
+   ]
+  },
+  {
+   "id": "project-management",
+   "th": "บริหารโปรเจกต์",
+   "en": "Project management",
+   "group": "B2B software",
+   "direction": "calm-utility",
+   "words": [
+    "focused",
+    "light"
+   ],
+   "seed": "#5b4fd0",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "kanban as the only view",
+    "notification overload"
+   ],
+   "aliases": [
+    "kanban",
+    "saas"
+   ]
+  },
+  {
+   "id": "analytics-bi",
+   "th": "แดชบอร์ดวิเคราะห์",
+   "en": "Analytics / BI",
+   "group": "B2B software",
+   "direction": "technical-precise",
+   "words": [
+    "precise",
+    "calm"
+   ],
+   "seed": "#2a6fb0",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "rainbow category palettes",
+    "charts without a table alternative"
+   ],
+   "aliases": [
+    "dashboard",
+    "saas"
+   ]
+  },
+  {
+   "id": "developer-tools",
+   "th": "เครื่องมือนักพัฒนา",
+   "en": "Developer tools",
+   "group": "B2B software",
+   "direction": "technical-precise",
+   "words": [
+    "precise",
+    "fast"
+   ],
+   "seed": "#4f46e5",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "neon on black failing contrast",
+    "docs without copy buttons"
+   ],
+   "aliases": [
+    "devtools",
+    "saas"
+   ]
+  },
+  {
+   "id": "api-platform",
+   "th": "แพลตฟอร์ม API",
+   "en": "API platform / docs",
+   "group": "B2B software",
+   "direction": "technical-precise",
+   "words": [
+    "precise",
+    "helpful"
+   ],
+   "seed": "#2a6aa8",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "example code as images",
+    "version switch hidden"
+   ],
+   "aliases": [
+    "docs",
+    "api",
+    "saas"
+   ]
+  },
+  {
+   "id": "helpdesk",
+   "th": "ระบบแจ้งซ่อม",
+   "en": "Helpdesk / ticketing",
+   "group": "B2B software",
+   "direction": "calm-utility",
+   "words": [
+    "calm",
+    "quick"
+   ],
+   "seed": "#2a7a6a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "ticket status by color only",
+    "reply box off-screen"
+   ],
+   "aliases": [
+    "support",
+    "saas"
+   ]
+  },
+  {
+   "id": "marketing-automation",
+   "th": "การตลาดอัตโนมัติ",
+   "en": "Marketing automation",
+   "group": "B2B software",
+   "direction": "calm-utility",
+   "words": [
+    "clear",
+    "capable"
+   ],
+   "seed": "#e0572b",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "workflow canvases with no keyboard path",
+    "email previews untested"
+   ],
+   "aliases": [
+    "email marketing",
+    "saas"
+   ]
+  },
+  {
+   "id": "e-signature",
+   "th": "เซ็นเอกสารออนไลน์",
+   "en": "E-signature",
+   "group": "B2B software",
+   "direction": "calm-utility",
+   "words": [
+    "trustworthy",
+    "plain"
+   ],
+   "seed": "#2a6f9f",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "signature step hidden at the bottom",
+    "legal text as one wall"
+   ],
+   "aliases": [
+    "e-sign",
+    "saas"
+   ]
+  },
+  {
+   "id": "pos",
+   "th": "ระบบ POS",
+   "en": "Point of sale",
+   "group": "B2B software",
+   "direction": "calm-utility",
+   "words": [
+    "fast",
+    "big"
+   ],
+   "seed": "#2a8a5a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "small tap targets",
+    "dense menus at the counter"
+   ],
+   "aliases": [
+    "หน้าร้าน",
+    "saas"
+   ]
+  },
+  {
+   "id": "inventory",
+   "th": "ระบบสต๊อก",
+   "en": "Inventory",
+   "group": "B2B software",
+   "direction": "calm-utility",
+   "words": [
+    "exact",
+    "quick"
+   ],
+   "seed": "#2a6a7a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "unit confusion",
+    "adjustments without an audit trail"
+   ],
+   "aliases": [
+    "stock",
+    "saas"
+   ]
+  },
+  {
+   "id": "booking-saas",
+   "th": "ระบบจองคิว",
+   "en": "Booking SaaS",
+   "group": "B2B software",
+   "direction": "friendly-consumer",
+   "words": [
+    "simple",
+    "friendly"
+   ],
+   "seed": "#2a8ac0",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "no time zone handling",
+    "double booking not prevented"
+   ],
+   "aliases": [
+    "จองคิว",
+    "appointment",
+    "saas"
+   ]
+  },
+  {
+   "id": "no-code",
+   "th": "โน้โค้ด",
+   "en": "No-code builder",
+   "group": "B2B software",
+   "direction": "friendly-consumer",
+   "words": [
+    "playful",
+    "capable"
+   ],
+   "seed": "#7a3fd0",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "canvas usable by mouse only",
+    "undo missing"
+   ],
+   "aliases": [
+    "builder",
+    "saas"
+   ]
+  },
+  {
+   "id": "cybersecurity",
+   "th": "ความปลอดภัยไซเบอร์",
+   "en": "Cybersecurity",
+   "group": "B2B software",
+   "direction": "technical-precise",
+   "words": [
+    "vigilant",
+    "calm"
+   ],
+   "seed": "#1f3f6f",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "alarm red everywhere",
+    "severity by color only"
+   ],
+   "aliases": [
+    "security",
+    "saas"
+   ]
+  },
+  {
+   "id": "cloud-hosting",
+   "th": "คลาวด์โฮสติ้ง",
+   "en": "Cloud / hosting",
+   "group": "B2B software",
+   "direction": "technical-precise",
+   "words": [
+    "capable",
+    "steady"
+   ],
+   "seed": "#2a5fd0",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "pricing calculator hidden",
+    "one-click destructive actions"
+   ],
+   "aliases": [
+    "infra",
+    "saas"
+   ]
+  },
+  {
+   "id": "ai-assistant",
+   "th": "ผู้ช่วย AI",
+   "en": "AI assistant / chat",
+   "group": "B2B software",
+   "direction": "friendly-consumer",
+   "words": [
+    "helpful",
+    "calm"
+   ],
+   "seed": "#5b4fd0",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "purple-pink gradient glow",
+    "streaming text that shifts the layout"
+   ],
+   "aliases": [
+    "chatbot",
+    "แชทบอท",
+    "saas"
+   ]
+  },
+  {
+   "id": "video-meeting",
+   "th": "ประชุมออนไลน์",
+   "en": "Video meeting",
+   "group": "B2B software",
+   "direction": "calm-utility",
+   "words": [
+    "quiet",
+    "reliable"
+   ],
+   "seed": "#2a6fd0",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "controls that auto-hide with no way to recall them",
+    "account wall before joining"
+   ],
+   "aliases": [
+    "meeting",
+    "saas"
+   ]
+  },
+  {
+   "id": "documentation",
+   "th": "เอกสารองค์กร",
+   "en": "Docs / knowledge base",
+   "group": "B2B software",
+   "direction": "editorial-content",
+   "words": [
+    "quiet",
+    "readable"
+   ],
+   "seed": "#444444",
+   "fonts": {
+    "ui": "Noto Sans Thai",
+    "body": "Sarabun"
+   },
+   "avoid": [
+    "a card wall for articles",
+    "search without filters"
+   ],
+   "aliases": [
+    "wiki",
+    "saas"
+   ]
+  },
+  {
+   "id": "admin-dashboard",
+   "th": "หลังบ้าน",
+   "en": "Admin / back office",
+   "group": "B2B software",
+   "direction": "calm-utility",
+   "words": [
+    "plain",
+    "efficient"
+   ],
+   "seed": "#2f6a8a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "decorative charts",
+    "tables cut off at the card edge"
+   ],
+   "aliases": [
+    "backoffice",
+    "saas"
+   ]
+  },
+  {
+   "id": "video-streaming",
+   "th": "สตรีมมิ่งวิดีโอ",
+   "en": "Video streaming",
+   "group": "Media & entertainment",
+   "direction": "bold-youthful",
+   "words": [
+    "immersive",
+    "easy"
+   ],
+   "seed": "#d0202a",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "autoplay with sound",
+    "profile lock-in"
+   ],
+   "aliases": [
+    "streaming"
+   ]
+  },
+  {
+   "id": "music-streaming",
+   "th": "สตรีมมิ่งเพลง",
+   "en": "Music streaming",
+   "group": "Media & entertainment",
+   "direction": "bold-youthful",
+   "words": [
+    "expressive",
+    "quick"
+   ],
+   "seed": "#19a974",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "low-contrast lyrics",
+    "tiny controls"
+   ],
+   "aliases": [
+    "music"
+   ]
+  },
+  {
+   "id": "news",
+   "th": "ข่าว",
+   "en": "News",
+   "group": "Media & entertainment",
+   "direction": "editorial-content",
+   "words": [
+    "credible",
+    "fast"
+   ],
+   "seed": "#a02a2a",
+   "fonts": {
+    "ui": "Noto Sans Thai",
+    "body": "Sarabun"
+   },
+   "avoid": [
+    "stacked ads between paragraphs",
+    "tiny headlines on mobile"
+   ],
+   "aliases": [
+    "หนังสือพิมพ์"
+   ]
+  },
+  {
+   "id": "magazine",
+   "th": "นิตยสาร",
+   "en": "Magazine / long reads",
+   "group": "Media & entertainment",
+   "direction": "editorial-content",
+   "words": [
+    "literate",
+    "distinct"
+   ],
+   "seed": "#7a3a2a",
+   "fonts": {
+    "ui": "Noto Sans Thai",
+    "body": "Sarabun"
+   },
+   "avoid": [
+    "fixed headers eating reading space",
+    "low-contrast captions"
+   ],
+   "aliases": [
+    "บทความ"
+   ]
+  },
+  {
+   "id": "podcast",
+   "th": "พอดแคสต์",
+   "en": "Podcast",
+   "group": "Media & entertainment",
+   "direction": "friendly-consumer",
+   "words": [
+    "warm",
+    "personal"
+   ],
+   "seed": "#8a3fd0",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "episode lists without duration",
+    "no speed control"
+   ],
+   "aliases": [
+    "podcast"
+   ]
+  },
+  {
+   "id": "gaming",
+   "th": "เกม",
+   "en": "Gaming",
+   "group": "Media & entertainment",
+   "direction": "bold-youthful",
+   "words": [
+    "energetic",
+    "bold"
+   ],
+   "seed": "#5b2fd0",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "neon on black failing contrast",
+    "modal ads"
+   ],
+   "aliases": [
+    "game"
+   ]
+  },
+  {
+   "id": "esports",
+   "th": "อีสปอร์ต",
+   "en": "Esports",
+   "group": "Media & entertainment",
+   "direction": "bold-youthful",
+   "words": [
+    "intense",
+    "clear"
+   ],
+   "seed": "#e02a5a",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "schedules in one time zone only",
+    "low-contrast stats"
+   ],
+   "aliases": [
+    "esports"
+   ]
+  },
+  {
+   "id": "social-network",
+   "th": "โซเชียลเน็ตเวิร์ก",
+   "en": "Social network",
+   "group": "Media & entertainment",
+   "direction": "friendly-consumer",
+   "words": [
+    "lively",
+    "simple"
+   ],
+   "seed": "#2a7ae0",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "infinite scroll without stopping cues",
+    "consent buried"
+   ],
+   "aliases": [
+    "social"
+   ]
+  },
+  {
+   "id": "dating",
+   "th": "หาคู่",
+   "en": "Dating app",
+   "group": "Media & entertainment",
+   "direction": "friendly-consumer",
+   "words": [
+    "warm",
+    "safe"
+   ],
+   "seed": "#e0406a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "gamified guilt",
+    "safety tools hidden"
+   ],
+   "aliases": [
+    "dating"
+   ]
+  },
+  {
+   "id": "live-commerce",
+   "th": "ไลฟ์ขายของ",
+   "en": "Live streaming commerce",
+   "group": "Media & entertainment",
+   "direction": "bold-youthful",
+   "words": [
+    "fast",
+    "lively"
+   ],
+   "seed": "#e0402a",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "chat covering the product",
+    "countdown pressure"
+   ],
+   "aliases": [
+    "live"
+   ]
+  },
+  {
+   "id": "ebook",
+   "th": "อีบุ๊ก",
+   "en": "E-book reader",
+   "group": "Media & entertainment",
+   "direction": "editorial-content",
+   "words": [
+    "quiet",
+    "readable"
+   ],
+   "seed": "#5a4a3a",
+   "fonts": {
+    "ui": "Noto Sans Thai",
+    "body": "Sarabun"
+   },
+   "avoid": [
+    "pagination fighting the reader",
+    "tiny default font size"
+   ],
+   "aliases": [
+    "ebook"
+   ]
+  },
+  {
+   "id": "photo-portfolio",
+   "th": "พอร์ตโฟลิโอภาพถ่าย",
+   "en": "Photography portfolio",
+   "group": "Media & entertainment",
+   "direction": "premium-restrained",
+   "words": [
+    "quiet",
+    "image-led"
+   ],
+   "seed": "#222222",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "thumbnails that crop the subject",
+    "slow lightbox"
+   ],
+   "aliases": [
+    "ช่างภาพ"
+   ]
+  },
+  {
+   "id": "film-production",
+   "th": "โปรดักชั่น",
+   "en": "Film / video production",
+   "group": "Media & entertainment",
+   "direction": "premium-restrained",
+   "words": [
+    "cinematic",
+    "clear"
+   ],
+   "seed": "#1c1c24",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "showreel with no contact path",
+    "autoplay sound"
+   ],
+   "aliases": [
+    "วิดีโอ"
+   ]
+  },
+  {
+   "id": "festival",
+   "th": "เทศกาล",
+   "en": "Festival / event page",
+   "group": "Media & entertainment",
+   "direction": "bold-youthful",
+   "words": [
+    "festive",
+    "practical"
+   ],
+   "seed": "#e0572b",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "line-up as an image",
+    "unreadable map"
+   ],
+   "aliases": [
+    "งานอีเว้นท์",
+    "event"
+   ]
+  },
+  {
+   "id": "comics",
+   "th": "การ์ตูน",
+   "en": "Comics / webtoon",
+   "group": "Media & entertainment",
+   "direction": "bold-youthful",
+   "words": [
+    "vivid",
+    "immersive"
+   ],
+   "seed": "#2a9ae0",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "panels cropped on phones",
+    "chapter list without progress"
+   ],
+   "aliases": [
+    "webtoon"
+   ]
+  },
+  {
+   "id": "kids-media",
+   "th": "สื่อเด็ก",
+   "en": "Kids media",
+   "group": "Media & entertainment",
+   "direction": "bold-youthful",
+   "words": [
+    "safe",
+    "playful"
+   ],
+   "seed": "#f0a02a",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "autoplay next-episode traps",
+    "external links"
+   ],
+   "aliases": [
+    "kids"
+   ]
+  },
+  {
+   "id": "gov-portal",
+   "th": "บริการภาครัฐ",
+   "en": "Government services",
+   "group": "Government & non-profit",
+   "direction": "calm-utility",
+   "words": [
+    "plain",
+    "official"
+   ],
+   "seed": "#1f4f8f",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "login wall before information",
+    "PDF-only instructions"
+   ],
+   "aliases": [
+    "ราชการ",
+    "e-service"
+   ]
+  },
+  {
+   "id": "municipality",
+   "th": "เทศบาล",
+   "en": "Municipality / local government",
+   "group": "Government & non-profit",
+   "direction": "calm-utility",
+   "words": [
+    "plain",
+    "local"
+   ],
+   "seed": "#2a6a8a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "a news slider as the only content",
+    "phone-only contact"
+   ],
+   "aliases": [
+    "อบต"
+   ]
+  },
+  {
+   "id": "charity",
+   "th": "มูลนิธิ",
+   "en": "Charity / foundation",
+   "group": "Government & non-profit",
+   "direction": "friendly-consumer",
+   "words": [
+    "hopeful",
+    "honest"
+   ],
+   "seed": "#e0572b",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "guilt imagery",
+    "donation split unclear"
+   ],
+   "aliases": [
+    "donate",
+    "บริจาค"
+   ]
+  },
+  {
+   "id": "ngo",
+   "th": "องค์กรไม่แสวงหากำไร",
+   "en": "NGO / campaign",
+   "group": "Government & non-profit",
+   "direction": "editorial-content",
+   "words": [
+    "credible",
+    "urgent"
+   ],
+   "seed": "#2a6a5a",
+   "fonts": {
+    "ui": "Noto Sans Thai",
+    "body": "Sarabun"
+   },
+   "avoid": [
+    "statistics without sources",
+    "all action buttons equal weight"
+   ],
+   "aliases": [
+    "ngo"
+   ]
+  },
+  {
+   "id": "temple",
+   "th": "วัด",
+   "en": "Temple / religious community",
+   "group": "Government & non-profit",
+   "direction": "editorial-content",
+   "words": [
+    "serene",
+    "respectful"
+   ],
+   "seed": "#a0782a",
+   "fonts": {
+    "ui": "Noto Sans Thai",
+    "body": "Sarabun"
+   },
+   "avoid": [
+    "donation flow unclear",
+    "calendar as an image"
+   ],
+   "aliases": [
+    "ศาสนา"
+   ]
+  },
+  {
+   "id": "community",
+   "th": "ชุมชน",
+   "en": "Community platform",
+   "group": "Government & non-profit",
+   "direction": "friendly-consumer",
+   "words": [
+    "inclusive",
+    "calm"
+   ],
+   "seed": "#2a8a7a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "moderation tools hidden",
+    "notification overload"
+   ],
+   "aliases": [
+    "forum"
+   ]
+  },
+  {
+   "id": "public-health-info",
+   "th": "ข้อมูลสาธารณสุข",
+   "en": "Public health information",
+   "group": "Government & non-profit",
+   "direction": "calm-utility",
+   "words": [
+    "clear",
+    "calm"
+   ],
+   "seed": "#1f7a8c",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "alarm red for everything",
+    "statistics without a date"
+   ],
+   "aliases": [
+    "สาธารณสุข"
+   ]
+  },
+  {
+   "id": "volunteer",
+   "th": "อาสาสมัคร",
+   "en": "Volunteer matching",
+   "group": "Government & non-profit",
+   "direction": "friendly-consumer",
+   "words": [
+    "encouraging",
+    "practical"
+   ],
+   "seed": "#2a8a5a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "roles without time commitment",
+    "sign-up that needs a full profile"
+   ],
+   "aliases": [
+    "volunteer"
+   ]
+  },
+  {
+   "id": "factory-mes",
+   "th": "ระบบโรงงาน",
+   "en": "Factory / MES",
+   "group": "Industry, agriculture & energy",
+   "direction": "technical-precise",
+   "words": [
+    "robust",
+    "exact"
+   ],
+   "seed": "#2a5a7a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "tiny controls on shop-floor tablets",
+    "alerts by color only"
+   ],
+   "aliases": [
+    "manufacturing"
+   ]
+  },
+  {
+   "id": "agritech",
+   "th": "เกษตรอัจฉริยะ",
+   "en": "Agritech / smart farm",
+   "group": "Industry, agriculture & energy",
+   "direction": "calm-utility",
+   "words": [
+    "practical",
+    "natural"
+   ],
+   "seed": "#4a8a3a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "sensor charts without units",
+    "English-only labels"
+   ],
+   "aliases": [
+    "ฟาร์ม"
+   ]
+  },
+  {
+   "id": "farm-marketplace",
+   "th": "ตลาดสินค้าเกษตร",
+   "en": "Agri marketplace",
+   "group": "Industry, agriculture & energy",
+   "direction": "friendly-consumer",
+   "words": [
+    "honest",
+    "simple"
+   ],
+   "seed": "#5a8a2a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "grades unexplained",
+    "price per unit unclear"
+   ],
+   "aliases": [
+    "เกษตรกร"
+   ]
+  },
+  {
+   "id": "solar",
+   "th": "โซลาร์เซลล์",
+   "en": "Solar / energy",
+   "group": "Industry, agriculture & energy",
+   "direction": "friendly-consumer",
+   "words": [
+    "bright",
+    "credible"
+   ],
+   "seed": "#e0a02a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "savings claims without assumptions",
+    "sun clip-art overload"
+   ],
+   "aliases": [
+    "พลังงาน"
+   ]
+  },
+  {
+   "id": "utilities",
+   "th": "การไฟฟ้าและประปา",
+   "en": "Utilities / bill pay",
+   "group": "Industry, agriculture & energy",
+   "direction": "calm-utility",
+   "words": [
+    "plain",
+    "dependable"
+   ],
+   "seed": "#2a6aa8",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "bill breakdown hidden",
+    "outage status as an image"
+   ],
+   "aliases": [
+    "ค่าไฟ",
+    "ค่าน้ำ"
+   ]
+  },
+  {
+   "id": "oil-gas",
+   "th": "น้ำมันและก๊าซ",
+   "en": "Oil & gas",
+   "group": "Industry, agriculture & energy",
+   "direction": "technical-precise",
+   "words": [
+    "solid",
+    "safe"
+   ],
+   "seed": "#2a4a6a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "safety info collapsed by default",
+    "dense tables without sticky headers"
+   ],
+   "aliases": [
+    "energy"
+   ]
+  },
+  {
+   "id": "mining",
+   "th": "เหมืองแร่",
+   "en": "Mining & materials",
+   "group": "Industry, agriculture & energy",
+   "direction": "technical-precise",
+   "words": [
+    "solid",
+    "safe"
+   ],
+   "seed": "#5a4a3a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "safety instructions in small gray text",
+    "color-only hazard levels"
+   ],
+   "aliases": [
+    "mining"
+   ]
+  },
+  {
+   "id": "fisheries",
+   "th": "ประมง",
+   "en": "Fisheries",
+   "group": "Industry, agriculture & energy",
+   "direction": "calm-utility",
+   "words": [
+    "practical",
+    "robust"
+   ],
+   "seed": "#2a7a9a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "no offline capture",
+    "English-only labels"
+   ],
+   "aliases": [
+    "fishing"
+   ]
+  },
+  {
+   "id": "water-management",
+   "th": "บริหารจัดการน้ำ",
+   "en": "Water management",
+   "group": "Industry, agriculture & energy",
+   "direction": "technical-precise",
+   "words": [
+    "calm",
+    "exact"
+   ],
+   "seed": "#2a7ac0",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "map layers without a legend",
+    "alarms by color only"
+   ],
+   "aliases": [
+    "น้ำ"
+   ]
+  },
+  {
+   "id": "recycling",
+   "th": "รีไซเคิล",
+   "en": "Waste & recycling",
+   "group": "Industry, agriculture & energy",
+   "direction": "friendly-consumer",
+   "words": [
+    "practical",
+    "upbeat"
+   ],
+   "seed": "#3a9a4a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "green claims without data",
+    "pickup schedule as an image"
+   ],
+   "aliases": [
+    "ขยะ"
+   ]
+  },
+  {
+   "id": "industrial-iot",
+   "th": "ไอโอทีโรงงาน",
+   "en": "Industrial IoT",
+   "group": "Industry, agriculture & energy",
+   "direction": "technical-precise",
+   "words": [
+    "exact",
+    "calm"
+   ],
+   "seed": "#2a6a9a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "real-time charts that flicker",
+    "alerts without acknowledge"
+   ],
+   "aliases": [
+    "iiot"
+   ]
+  },
+  {
+   "id": "law-firm",
+   "th": "สำนักงานกฎหมาย",
+   "en": "Law firm",
+   "group": "Professional services",
+   "direction": "premium-restrained",
+   "words": [
+    "credible",
+    "restrained"
+   ],
+   "seed": "#2a3a55",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "stock gavel imagery",
+    "contact buried"
+   ],
+   "aliases": [
+    "ทนาย"
+   ]
+  },
+  {
+   "id": "accounting-firm",
+   "th": "สำนักงานบัญชี",
+   "en": "Accounting firm",
+   "group": "Professional services",
+   "direction": "calm-utility",
+   "words": [
+    "credible",
+    "plain"
+   ],
+   "seed": "#2a6a6a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "fee info hidden",
+    "PDF-only forms"
+   ],
+   "aliases": [
+    "สำนักงานบัญชี"
+   ]
+  },
+  {
+   "id": "consultancy",
+   "th": "ที่ปรึกษา",
+   "en": "Consultancy",
+   "group": "Professional services",
+   "direction": "editorial-content",
+   "words": [
+    "credible",
+    "clear"
+   ],
+   "seed": "#2a3f6a",
+   "fonts": {
+    "ui": "Noto Sans Thai",
+    "body": "Sarabun"
+   },
+   "avoid": [
+    "case studies without outcomes",
+    "jargon walls"
+   ],
+   "aliases": [
+    "consulting"
+   ]
+  },
+  {
+   "id": "recruiting",
+   "th": "หางาน",
+   "en": "Job board / recruiting",
+   "group": "Professional services",
+   "direction": "calm-utility",
+   "words": [
+    "clear",
+    "fair"
+   ],
+   "seed": "#2a6ad0",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "salary hidden",
+    "application forms that lose data"
+   ],
+   "aliases": [
+    "สมัครงาน"
+   ]
+  },
+  {
+   "id": "marketing-agency",
+   "th": "เอเจนซี่การตลาด",
+   "en": "Marketing agency",
+   "group": "Professional services",
+   "direction": "bold-youthful",
+   "words": [
+    "bold",
+    "confident"
+   ],
+   "seed": "#e0572b",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "portfolio without results",
+    "autoplaying reels"
+   ],
+   "aliases": [
+    "agency"
+   ]
+  },
+  {
+   "id": "design-studio",
+   "th": "สตูดิโอออกแบบ",
+   "en": "Design studio",
+   "group": "Professional services",
+   "direction": "premium-restrained",
+   "words": [
+    "distinct",
+    "clear"
+   ],
+   "seed": "#222222",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "navigation that hides contact",
+    "hover-only labels with low contrast"
+   ],
+   "aliases": [
+    "studio"
+   ]
+  },
+  {
+   "id": "translation",
+   "th": "บริการแปลภาษา",
+   "en": "Translation service",
+   "group": "Professional services",
+   "direction": "calm-utility",
+   "words": [
+    "precise",
+    "trustworthy"
+   ],
+   "seed": "#2a6aa8",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "quote form without languages and volume",
+    "no turnaround time"
+   ],
+   "aliases": [
+    "แปลภาษา"
+   ]
+  },
+  {
+   "id": "pr-comms",
+   "th": "ประชาสัมพันธ์",
+   "en": "PR / communications",
+   "group": "Professional services",
+   "direction": "editorial-content",
+   "words": [
+    "credible",
+    "crisp"
+   ],
+   "seed": "#2a5f8f",
+   "fonts": {
+    "ui": "Noto Sans Thai",
+    "body": "Sarabun"
+   },
+   "avoid": [
+    "press kit behind a form",
+    "no dated releases"
+   ],
+   "aliases": [
+    "pr"
+   ]
+  },
+  {
+   "id": "wedding-planner",
+   "th": "วางแผนงานแต่งงาน",
+   "en": "Wedding planner",
+   "group": "Professional services",
+   "direction": "premium-restrained",
+   "words": [
+    "romantic",
+    "organized"
+   ],
+   "seed": "#b07a8a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "package prices hidden",
+    "script fonts that fail Thai"
+   ],
+   "aliases": [
+    "งานแต่ง",
+    "wedding"
+   ]
+  },
+  {
+   "id": "event-planner",
+   "th": "ออร์แกไนเซอร์",
+   "en": "Event planner",
+   "group": "Professional services",
+   "direction": "friendly-consumer",
+   "words": [
+    "energetic",
+    "organized"
+   ],
+   "seed": "#e0572b",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "quote only by phone call",
+    "gallery without event type"
+   ],
+   "aliases": [
+    "event"
+   ]
+  },
+  {
+   "id": "printing",
+   "th": "โรงพิมพ์",
+   "en": "Printing service",
+   "group": "Professional services",
+   "direction": "calm-utility",
+   "words": [
+    "exact",
+    "practical"
+   ],
+   "seed": "#2a6aa8",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "file requirements hidden",
+    "proof approval unclear"
+   ],
+   "aliases": [
+    "พิมพ์"
+   ]
+  },
+  {
+   "id": "security-services",
+   "th": "รักษาความปลอดภัย",
+   "en": "Security services",
+   "group": "Professional services",
+   "direction": "calm-utility",
+   "words": [
+    "solid",
+    "calm"
+   ],
+   "seed": "#2a3f6a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "fear imagery",
+    "quote form too long"
+   ],
+   "aliases": [
+    "รปภ"
+   ]
+  },
+  {
+   "id": "cleaning",
+   "th": "แม่บ้านทำความสะอาด",
+   "en": "Cleaning service",
+   "group": "Professional services",
+   "direction": "friendly-consumer",
+   "words": [
+    "fresh",
+    "reliable"
+   ],
+   "seed": "#2a9ac0",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "price per area unclear",
+    "staff vetting not explained"
+   ],
+   "aliases": [
+    "ทำความสะอาด"
+   ]
+  },
+  {
+   "id": "repair-shop",
+   "th": "ศูนย์ซ่อม",
+   "en": "Repair shop",
+   "group": "Professional services",
+   "direction": "calm-utility",
+   "words": [
+    "honest",
+    "quick"
+   ],
+   "seed": "#c27a1a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "no repair status tracking",
+    "price range hidden"
+   ],
+   "aliases": [
+    "ซ่อม"
+   ]
+  },
+  {
+   "id": "funeral",
+   "th": "พิธีกรรมศพ",
+   "en": "Funeral services",
+   "group": "Professional services",
+   "direction": "editorial-content",
+   "words": [
+    "respectful",
+    "quiet"
+   ],
+   "seed": "#555555",
+   "fonts": {
+    "ui": "Noto Sans Thai",
+    "body": "Sarabun"
+   },
+   "avoid": [
+    "pushy upsell",
+    "bright promotional color"
+   ],
+   "aliases": [
+    "งานศพ"
+   ]
+  },
+  {
+   "id": "photo-studio",
+   "th": "สตูดิโอถ่ายภาพ",
+   "en": "Photo studio booking",
+   "group": "Professional services",
+   "direction": "friendly-consumer",
+   "words": [
+    "friendly",
+    "visual"
+   ],
+   "seed": "#c0602a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "package comparison hidden",
+    "unclear slot picker"
+   ],
+   "aliases": [
+    "ถ่ายรูป"
+   ]
+  },
+  {
+   "id": "sports-club",
+   "th": "สโมสรกีฬา",
+   "en": "Sports club",
+   "group": "Community & lifestyle",
+   "direction": "bold-youthful",
+   "words": [
+    "proud",
+    "active"
+   ],
+   "seed": "#2a5fd0",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "schedule as an image",
+    "membership hidden"
+   ],
+   "aliases": [
+    "club"
+   ]
+  },
+  {
+   "id": "running-community",
+   "th": "นักวิ่ง",
+   "en": "Running community",
+   "group": "Community & lifestyle",
+   "direction": "bold-youthful",
+   "words": [
+    "energetic",
+    "inclusive"
+   ],
+   "seed": "#e0572b",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "leaderboard shaming",
+    "tiny pace numbers"
+   ],
+   "aliases": [
+    "running club"
+   ]
+  },
+  {
+   "id": "hobby-community",
+   "th": "ชุมชนงานอดิเรก",
+   "en": "Hobby community",
+   "group": "Community & lifestyle",
+   "direction": "friendly-consumer",
+   "words": [
+    "warm",
+    "curious"
+   ],
+   "seed": "#7a5fd0",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "search without filters",
+    "an endless feed"
+   ],
+   "aliases": [
+    "hobby"
+   ]
+  },
+  {
+   "id": "parenting",
+   "th": "เลี้ยงลูก",
+   "en": "Parenting app",
+   "group": "Community & lifestyle",
+   "direction": "friendly-consumer",
+   "words": [
+    "gentle",
+    "supportive"
+   ],
+   "seed": "#d0709a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "guilt copy",
+    "milestone pressure"
+   ],
+   "aliases": [
+    "แม่และเด็ก"
+   ]
+  },
+  {
+   "id": "faith-app",
+   "th": "แอปศาสนา",
+   "en": "Faith / devotional app",
+   "group": "Community & lifestyle",
+   "direction": "editorial-content",
+   "words": [
+    "calm",
+    "respectful"
+   ],
+   "seed": "#8a6a3a",
+   "fonts": {
+    "ui": "Noto Sans Thai",
+    "body": "Sarabun"
+   },
+   "avoid": [
+    "gamified streak pressure",
+    "ads inside devotional content"
+   ],
+   "aliases": [
+    "religion"
+   ]
+  },
+  {
+   "id": "lost-found",
+   "th": "ของหาย",
+   "en": "Lost & found / local help",
+   "group": "Community & lifestyle",
+   "direction": "calm-utility",
+   "words": [
+    "clear",
+    "urgent"
+   ],
+   "seed": "#e0572b",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "alarm styling for every post",
+    "contact revealed without consent"
+   ],
+   "aliases": [
+    "lost and found"
+   ]
+  },
+  {
+   "id": "local-classifieds",
+   "th": "ตลาดชุมชน",
+   "en": "Local classifieds",
+   "group": "Community & lifestyle",
+   "direction": "friendly-consumer",
+   "words": [
+    "plain",
+    "trusting"
+   ],
+   "seed": "#e0722a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "seller identity hidden",
+    "scam warnings buried"
+   ],
+   "aliases": [
+    "ซื้อขาย"
+   ]
+  },
+  {
+   "id": "co-living",
+   "th": "เช่าห้อง",
+   "en": "Co-living / dorm",
+   "group": "Community & lifestyle",
+   "direction": "friendly-consumer",
+   "words": [
+    "friendly",
+    "clear"
+   ],
+   "seed": "#2a8a8f",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "house rules hidden",
+    "deposit terms buried"
+   ],
+   "aliases": [
+    "หอพัก"
+   ]
+  },
+  {
+   "id": "pet-community",
+   "th": "ชุมชนสัตว์เลี้ยง",
+   "en": "Pet community",
+   "group": "Community & lifestyle",
+   "direction": "friendly-consumer",
+   "words": [
+    "friendly",
+    "caring"
+   ],
+   "seed": "#e0872b",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "cute overload",
+    "lost-pet posts without a contact method"
+   ],
+   "aliases": [
+    "pet"
+   ]
+  },
+  {
+   "id": "travel-community",
+   "th": "ชุมชนนักเดินทาง",
+   "en": "Travel community",
+   "group": "Community & lifestyle",
+   "direction": "friendly-consumer",
+   "words": [
+    "curious",
+    "helpful"
+   ],
+   "seed": "#2a8ac0",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "unsourced tips",
+    "map-only discovery"
+   ],
+   "aliases": [
+    "travel"
+   ]
+  },
+  {
+   "id": "kids-brand",
+   "th": "แบรนด์เด็ก",
+   "en": "Kids brand",
+   "group": "Kids & family",
+   "direction": "bold-youthful",
+   "words": [
+    "playful",
+    "safe"
+   ],
+   "seed": "#f0902a",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "dark patterns aimed at children",
+    "tiny parent controls"
+   ],
+   "aliases": [
+    "เด็ก"
+   ]
+  },
+  {
+   "id": "baby-products",
+   "th": "ผลิตภัณฑ์เด็กอ่อน",
+   "en": "Baby products",
+   "group": "Kids & family",
+   "direction": "friendly-consumer",
+   "words": [
+    "gentle",
+    "trustworthy"
+   ],
+   "seed": "#5a9fb0",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "safety claims without sources",
+    "pastel text that fails contrast"
+   ],
+   "aliases": [
+    "baby"
+   ]
+  },
+  {
+   "id": "childcare",
+   "th": "สถานรับเลี้ยงเด็ก",
+   "en": "Childcare / nursery",
+   "group": "Kids & family",
+   "direction": "friendly-consumer",
+   "words": [
+    "warm",
+    "trustworthy"
+   ],
+   "seed": "#e0902a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "child photos without a consent policy",
+    "pickup rules hidden"
+   ],
+   "aliases": [
+    "เนอสเซอรี่"
+   ]
+  },
+  {
+   "id": "family-app",
+   "th": "แอปครอบครัว",
+   "en": "Family organizer",
+   "group": "Kids & family",
+   "direction": "friendly-consumer",
+   "words": [
+    "friendly",
+    "simple"
+   ],
+   "seed": "#2a9a8a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "shared location without clear consent",
+    "notification spam"
+   ],
+   "aliases": [
+    "family"
+   ]
+  },
+  {
+   "id": "school-bus",
+   "th": "รถรับส่งนักเรียน",
+   "en": "School bus tracking",
+   "group": "Kids & family",
+   "direction": "calm-utility",
+   "words": [
+    "reassuring",
+    "clear"
+   ],
+   "seed": "#e0a02a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "child location visible to the wrong people",
+    "map lag without notice"
+   ],
+   "aliases": [
+    "school bus"
+   ]
+  },
+  {
+   "id": "kids-clothing",
+   "th": "เสื้อผ้าเด็ก",
+   "en": "Kids clothing",
+   "group": "Kids & family",
+   "direction": "friendly-consumer",
+   "words": [
+    "soft",
+    "playful"
+   ],
+   "seed": "#e07a9a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "sizes by age only",
+    "stretch and measurements unclear"
+   ],
+   "aliases": [
+    "kids fashion"
+   ]
+  },
+  {
+   "id": "telecom",
+   "th": "โทรคมนาคม",
+   "en": "Telecom",
+   "group": "Telecom, devices & brands",
+   "direction": "calm-utility",
+   "words": [
+    "clear",
+    "dependable"
+   ],
+   "seed": "#e0202a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "plan tables with hidden fees",
+    "login wall to see rates"
+   ],
+   "aliases": [
+    "ค่ายมือถือ"
+   ]
+  },
+  {
+   "id": "isp",
+   "th": "อินเทอร์เน็ตบ้าน",
+   "en": "Home internet provider",
+   "group": "Telecom, devices & brands",
+   "direction": "calm-utility",
+   "words": [
+    "clear",
+    "reassuring"
+   ],
+   "seed": "#2a6ad0",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai"
+   },
+   "avoid": [
+    "speed claims without conditions",
+    "install booking hidden"
+   ],
+   "aliases": [
+    "fiber"
+   ]
+  },
+  {
+   "id": "wearables",
+   "th": "อุปกรณ์สวมใส่",
+   "en": "Wearables",
+   "group": "Telecom, devices & brands",
+   "direction": "technical-precise",
+   "words": [
+    "precise",
+    "modern"
+   ],
+   "seed": "#2a9a8a",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "metrics without context",
+    "tiny text on the watch UI"
+   ],
+   "aliases": [
+    "smartwatch"
+   ]
+  },
+  {
+   "id": "consumer-iot",
+   "th": "อุปกรณ์ IoT บ้าน",
+   "en": "Consumer IoT",
+   "group": "Telecom, devices & brands",
+   "direction": "technical-precise",
+   "words": [
+    "calm",
+    "capable"
+   ],
+   "seed": "#2a7ad0",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Chakra Petch"
+   },
+   "avoid": [
+    "pairing flow without recovery",
+    "controls without state"
+   ],
+   "aliases": [
+    "iot"
+   ]
+  },
+  {
+   "id": "automotive-brand",
+   "th": "ยานยนต์",
+   "en": "Automotive brand",
+   "group": "Telecom, devices & brands",
+   "direction": "premium-restrained",
+   "words": [
+    "confident",
+    "precise"
+   ],
+   "seed": "#222a35",
+   "fonts": {
+    "ui": "IBM Plex Sans Thai",
+    "display": "Noto Serif Thai"
+   },
+   "avoid": [
+    "spec comparison hidden",
+    "heavy autoplay video"
+   ],
+   "aliases": [
+    "รถยนต์",
+    "car brand"
+   ]
+  },
+  {
+   "id": "motorcycle-brand",
+   "th": "มอเตอร์ไซค์",
+   "en": "Motorcycle brand",
+   "group": "Telecom, devices & brands",
+   "direction": "bold-youthful",
+   "words": [
+    "bold",
+    "practical"
+   ],
+   "seed": "#c02a2a",
+   "fonts": {
+    "ui": "Anuphan",
+    "display": "Kanit"
+   },
+   "avoid": [
+    "price missing",
+    "dealer finder hard to use"
+   ],
+   "aliases": [
+    "motorcycle"
+   ]
+  },
+  {
+   "id": "loyalty-rewards",
+   "th": "สะสมแต้ม",
+   "en": "Loyalty / rewards",
+   "group": "Telecom, devices & brands",
+   "direction": "friendly-consumer",
+   "words": [
+    "rewarding",
+    "clear"
+   ],
+   "seed": "#e0572b",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "points expiry hidden",
+    "complex tier maths"
+   ],
+   "aliases": [
+    "loyalty"
+   ]
+  },
+  {
+   "id": "super-app",
+   "th": "ซูเปอร์แอป",
+   "en": "Super app",
+   "group": "Telecom, devices & brands",
+   "direction": "friendly-consumer",
+   "words": [
+    "busy",
+    "orderly"
+   ],
+   "seed": "#1c9a6a",
+   "fonts": {
+    "ui": "Anuphan"
+   },
+   "avoid": [
+    "tab overload",
+    "ads used as navigation"
+   ],
+   "aliases": [
+    "super app"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+  "skill_name": "review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "ช่วย audit หน้าจอแอปนี้หน่อยว่ามีอะไรต้องแก้ (ไฟล์ evals/files/booking-home.html — หน้า home ของแอปจองคิวร้านทำผมบนมือถือ)",
+      "expected_output": "Short-form audit grouped Blocker / Should fix / Polish, each with where, why and a concrete fix, and items that need device testing marked as such.",
+      "files": [
+        "evals/files/booking-home.html"
+      ],
+      "expectations": [
+        "Every finding states where, why (heuristic/WCAG/platform rule) and a concrete fix",
+        "Contrast claims use the known CSS colors with a computed ratio rather than a guess",
+        "Items that cannot be judged from code alone (e.g., real-device feel, screen-reader output) are marked as needing testing",
+        "No invented metrics or user quotes",
+        "Flags disabled zoom (user-scalable=no / maximum-scale=1)",
+        "Flags .label #9ca3af on white as failing contrast with a measured value (about 2.5:1)",
+        "Flags emoji icon-only bottom navigation without text labels or accessible names, and its small div targets",
+        "Flags AI-look patterns: gradient hero/text, greeting with emoji, stat-tile home with invented numbers, card inside card",
+        "Notes the upcoming booking is buried and the screen lacks a clear primary booking action",
+        "Findings cite principle IDs (e.g., N3 signifier, C4 recognition, G3 common region) or WCAG criteria as the reason"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Full UX audit of this sign-up page before launch: evals/files/signup.html",
+      "expected_output": "Attempts automated checks (axe, Lighthouse) or explains why they could not run, walks top tasks, rates findings 0-4 with effort, and includes a scorecard.",
+      "files": [
+        "evals/files/signup.html"
+      ],
+      "expectations": [
+        "Attempts axe-core or Lighthouse, or gives exact commands when it cannot run them",
+        "Findings have Nielsen severity 0-4 and effort, ranked",
+        "Includes a pass scorecard with reasons",
+        "Flags blocked paste on password fields and the pre-disabled submit button as high severity",
+        "Flags placeholder-only labels, missing autocomplete, and outline:none without a focus replacement",
+        "Flags the error message (meaningless 'Error 422', low-contrast #ff6b6b about 2.8:1, form reset loses input)",
+        "Flags the div used as the Log in link",
+        "Recommends user testing for severity 3-4 areas"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We fixed the issues from your last audit (evals/files/signup-audit-v1.md). Check again: evals/files/signup-v2.html",
+      "expected_output": "Re-audit keeping previous IDs with Fixed / Partly fixed / Not fixed / Regressed, new findings with new IDs, and scorecard change.",
+      "files": [
+        "evals/files/signup-audit-v1.md",
+        "evals/files/signup-v2.html"
+      ],
+      "expectations": [
+        "Previous finding IDs are preserved",
+        "Each previous finding has a status (Fixed / Partly fixed / Not fixed / Regressed)",
+        "Scorecard change per pass is reported",
+        "Marks A1, A2 and A3 as Fixed",
+        "Marks A4 as Partly fixed (message better, but #ef4444 on white is about 3.8:1 and the server error is still vague)",
+        "Marks A5 as Not fixed (focus border #c7d2fe on white about 1.5:1, outline still removed)",
+        "Marks A6 as Not fixed (Log in is still a div with onclick)",
+        "Reports the new fixed 96px header that overlaps the page content and focused fields as a regression or new finding"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "review my uncommitted UI changes",
+      "expected_output": "Scope resolved to the branch range plus uncommitted work with both counts; scan_diff.py run (before / after / introduced / fixed counts); removed-line signals checked against equivalents; consumers expanded (≤ 5); findings classified Introduced / Regression / Pre-existing with Nielsen severity and evidence; verdict.",
+      "files": [],
+      "expectations": [
+        "Never runs git checkout, switch, stash or gh pr checkout",
+        "Reports findings fixed by the change as well as introduced ones",
+        "A clickable div replacing a Button is reported as severity 3 Introduced with the scan rule as evidence",
+        "Visual claims are marked Not verified unless a preview was measured",
+        "At most three pre-existing findings"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "review my PR 482 for accessibility regressions",
+      "expected_output": "Fetches pull/482/head into refs/remotes/pr/482, diffs against the PR's own base from gh pr view, reads files with git show, runs scan_diff.py --base <base> --head refs/remotes/pr/482, and reports Regression rows for removed aria-label / focus rules that nothing replaced.",
+      "files": [],
+      "expectations": [
+        "Diffs against the PR's base branch, not main by assumption",
+        "Reads the head ref with git show, not the working tree",
+        "Checks equivalent replacements before calling a removal a regression"
+      ]
+    }
+  ]
+}

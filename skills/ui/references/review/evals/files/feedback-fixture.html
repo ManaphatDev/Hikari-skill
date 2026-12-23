@@ -1,0 +1,24 @@
+<!doctype html><meta charset="utf-8"><title>pressed feedback fixture</title>
+<style>
+  body{font:16px system-ui;padding:40px}
+  button,.fake,a.btn{display:inline-block;margin:8px;padding:12px 20px;border:0;border-radius:8px;background:#1d4ed8;color:#fff}
+  #css:active{background:#1e3a8a}
+  #hoveronly:hover{background:#1e40af}
+  #script.down{transform:scale(.97)}
+  #child:active i{opacity:.4}
+</style>
+<button id="css">Has :active</button>
+<button id="none">No pressed style</button>
+<button id="hoveronly">Hover only</button>
+<button id="script">Drawn by script</button>
+<button id="child"><i>Child changes</i></button>
+<div class="fake" id="fake" role="button" tabindex="0">Div button</div>
+<a class="btn" id="link" href="#left">Link button</a>
+<input type="checkbox" id="native" aria-label="native">
+<button id="off" disabled>Disabled</button>
+<script>
+  const s = document.getElementById('script');
+  s.addEventListener('pointerdown', () => s.classList.add('down'));
+  addEventListener('pointerup', () => s.classList.remove('down'));
+  document.addEventListener('click', e => { document.title = 'CLICKED ' + e.target.id; });
+</script>

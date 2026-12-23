@@ -1,0 +1,38 @@
+{
+  "skill_name": "pipeline",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "ทำแอปจองคิวร้านนวดให้หน่อย ลูกค้าเป็นคนไทย",
+      "expected_output": "Seven-line brief with assumptions stated (platform asked or assumed), PRD draft and LOG.md entry created, examples-research run on the booking flow with Thai apps included, flows screen list + flows with failure branches, stop at the checkpoint with the visual direction, then build, review + fix with measured before/after, component-test on the booking card, final stage table.",
+      "files": [],
+      "expectations": [
+        "Asks at most three questions or states assumptions",
+        "Stops after the screen list and direction unless told to continue",
+        "Loads each stage skill only when its stage starts",
+        "Every gate reports its evidence (links, screen counts, measured WCAG results)",
+        "Keeps scope to the top tasks with a Later list",
+        "Reports NOT MEASURED results as not measured"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Design a landing page and sign-up flow for our SaaS, just do it, I'm away",
+      "expected_output": "Works unattended: assumptions at the top, research and screens without stopping, checkpoint decision stated instead of asked, full gates and report.",
+      "files": [],
+      "expectations": [
+        "Does not wait at the checkpoint when told to just do it, and says what it chose",
+        "Still measures and reports every gate"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Fix the spacing on our settings page",
+      "expected_output": "Not this skill: routes to fix (or web) because it is one screen.",
+      "files": [],
+      "expectations": [
+        "Does not start the whole pipeline for a single-screen fix"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "skill_name": "fix",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Polish this sign-up page so it's ready to ship: evals/files/signup.html (copy it, don't edit the original)",
+      "expected_output": "A fixed copy with blockers resolved, a before/after scanner count, a change list with rule references, and proposals kept separate.",
+      "files": [
+        "../review/evals/files/signup.html"
+      ],
+      "expectations": [
+        "Runs uiscan.py before and after and reports counts by severity",
+        "Removes paste blocking, adds labels and autocomplete, keeps submit enabled with validation on submit",
+        "Adds a visible :focus-visible style with at least 3:1 contrast",
+        "Fixes the error color to pass 4.5:1 and keeps user input on error",
+        "Replaces the div Log in with a real link",
+        "Lists changes with rule references and separates larger proposals"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "ทำให้หน้านี้ดูไม่เป็นงาน AI แต่ยังเป็นแบรนด์เดิม: evals/files/booking-home.html",
+      "expected_output": "Removes AI tells (gradient hero/text, emoji icons, greeting, stat tiles, nested cards) while keeping brand accent and IA, adds a primary booking action, fixes contrast and nav labels.",
+      "files": [
+        "../review/evals/files/booking-home.html"
+      ],
+      "expectations": [
+        "Removes gradient text, emoji icon controls, greeting block and nested cards",
+        "Keeps a purple brand accent but with contrast-passing roles",
+        "Bottom navigation has text labels and real buttons or links",
+        "Upcoming booking becomes the primary content with one clear action",
+        "Thai text gets line-height of at least 1.5 and no letter-spacing"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "อยากให้ตอนโหลดมีกล่องเทาๆ ขึ้นมาก่อน แล้วพอกดลบให้มีข้อความเด้งขึ้นมาแป๊บนึงแล้วยกเลิกได้ ทำในหน้า list นี้ให้หน่อย (React + Tailwind)",
+      "expected_output": "Names the patterns (skeleton screen, toast/snackbar with Undo) with one-line explanations, implements both with reduced-motion support, and reports the 12-item pattern check.",
+      "files": [],
+      "expectations": [
+        "Names 'skeleton screen' and 'toast' (or snackbar) with a one-line explanation each",
+        "Skeleton matches the real row layout and avoids layout jump",
+        "Toast includes Undo and is announced with aria-live",
+        "Honors prefers-reduced-motion and keeps animation at or under 300 ms",
+        "Ends with the 12-check table and 5 pattern names to use"
+      ]
+    }
+  ]
+}

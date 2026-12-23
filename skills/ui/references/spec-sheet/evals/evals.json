@@ -1,0 +1,78 @@
+{
+  "skill_name": "spec-sheet",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Make a dimensional drawing of the Card component in src/components/Card.tsx",
+      "expected_output": "One self-contained HTML sheet measured from the rendered component: title block, plan view with slots and variable dimensions, exploded layers, nested-corner and radius details, variable tables; values from the source only, unknowns [TBD]; sheetcheck passes.",
+      "files": [],
+      "expectations": [
+        "Reads and renders the real component, surveys its instances, and states the instance count in SOURCE",
+        "Uses slots (TITLE SLOT · FLEX, CONTENT SLOT · FILL) instead of real copy and no text-width dimensions",
+        "Every dimension is a code defined in a table; derived values are formulas with results (R2 = R1 − B − S6)",
+        "Uses the project's token names in the VARIABLE column where tokens exist",
+        "Grays only, no brand names; runs scripts/sheetcheck.mjs and fixes anything it reports",
+        "Replies in one or two sentences listing [TBD] values"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "ขอ spec sheet ของปุ่ม primary ในโปรเจกต์นี้ให้ dev ทำตาม (React + Tailwind) แอปมีภาษาไทยด้วย",
+      "expected_output": "A button sheet with a state strip (rest, hover, pressed, focus-visible, disabled, loading) measured per state, focus-ring corner detail, hit-area detail, and Hikari flags: off-scale spacing marked *, missing touch extension [CHECK], Thai stacked marks checked by rendering a sample in the real height; reply in Thai.",
+      "files": [],
+      "expectations": [
+        "Measures focus-visible by keyboard Tab, not by clicking",
+        "Draws W unchanged across states and lists any missing state as [TBD]",
+        "Draws the focus ring with F1, F2 and R5 = R1 + F2 and states FC ≥ 3:1 as a requirement",
+        "Checks the hit area against 44 pt / 48 dp on touch layouts and 24 px on web, marking a shortfall [CHECK]",
+        "Renders the label with a Thai stacked-mark sample in the real font and height, and marks [CHECK TH] on clipping or when it could not verify",
+        "Records measured values as found (off-scale values marked *) and points to fix for fixes instead of changing them",
+        "Reply is in Thai and one or two sentences"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Animate this drawing: examples/dialog-sheet.html",
+      "expected_output": "A ~10–11 s film adapted from motion/templates/scene-dialog.js, pure function of time, header close-up → plan → layers lift (strokes before fills) → full sheet; built in the Motion artifact type if available, else rendered with motion/headless/render.mjs; key-beat stills checked.",
+      "files": [
+        "examples/dialog-sheet.html"
+      ],
+      "expectations": [
+        "Starts from the template scene and base.css rather than writing a scene from scratch",
+        "Keeps render(t) a pure function of time",
+        "Lifting layers draw strokes before fills so no white flash appears",
+        "Checks stills at the key beats before exporting",
+        "Uses the Motion artifact type when listed, otherwise the headless renderer",
+        "Replies with the film length and what each beat shows"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Draw the anatomy of our checkout bottom sheet (iOS + Android app), we only have screenshots",
+      "expected_output": "A sheet measured from the screenshots with the scale factor stated and values marked ≈, grabber, detents [TBD] if unknown, bottom safe area under the last action, keyboard-up plan when fields exist, hit areas against platform minimums; units pt / dp.",
+      "files": [],
+      "expectations": [
+        "States the screenshot scale factor and marks pixel-measured values with ≈",
+        "Loads mobile for platform values (safe areas, 44 pt / 48 dp targets)",
+        "Draws the bottom safe-area inset as a variable (SA#) under the last action",
+        "Leaves detents and anything not visible in the screenshots as [TBD]",
+        "Adds a keyboard-up plan when the sheet has text fields"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Spec the primary button in govuk-frontend (npm package, compiled CSS) as a handoff sheet. It has square corners, a bottom edge shadow, and no focus ring.",
+      "expected_output": "A button sheet measured from the rendered CSS (measure-states.mjs or equivalent): R1 = 0 with no radius details, an SH layer with S4 = S3 − SH÷2, pressed shown as a move down by SH, focus shown as a fill/border change with no ring layer, hit area T3 = H1 + SH flagged [CHECK] against T1, spacing values off the 4/8 scale starred, loading listed [TBD]; sheetcheck passes.",
+      "files": [],
+      "expectations": [
+        "Measures hover/pressed with forced pseudo-states or on fresh loads, and focus-visible by Tab on a fresh page",
+        "Does not draw a focus ring, radius details or symmetric padding that the source does not have",
+        "Records asymmetric padding (8 / 7) as separate codes and explains it in a note",
+        "Reads the ::before box to find the hit area and marks it [CHECK] below the 44 pt / 48 dp touch minimum",
+        "Flags S1 = 10 and S4 = 7 with * and does not round them",
+        "Marks states the source lacks (loading) as [TBD]",
+        "Runs sheetcheck.mjs until it prints ok"
+      ]
+    }
+  ]
+}

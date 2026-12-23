@@ -1,0 +1,123 @@
+/* Hikari starter tokens, mapped from Radix Colors v3.0.0 (MIT, github.com/radix-ui/colors):
+   neutral = slate, accent = indigo, status = green / amber / red. Step numbers are in comments.
+   Roles were chosen so every pair in token-pairs.json passes WCAG 2.x (checked with
+   skills/ui/references/core/scripts/uicolor.py check). Some Radix steps used "as documented" fail WCAG 2
+   (e.g. step-7 borders, blue-9 under white text, step-11 text on step-3 tints), so this mapping
+   deliberately differs in those places. To rebrand: swap the indigo steps for another Radix
+   scale (or your brand scale) and re-run the checker. */
+
+:root {
+  --bg: #f9f9fb;            /* slate-2  app background */
+  --surface: #ffffff;       /* white    lists, panels, inputs */
+  --surface-2: #f0f0f3;     /* slate-3  hover, selected row, skeleton */
+  --text: #1c2024;          /* slate-12 primary text */
+  --text-2: #60646c;        /* slate-11 secondary + tertiary text (separate by size/weight) */
+  --border: #d9d9e0;        /* slate-6  decorative dividers only */
+  --border-strong: #8b8d98; /* slate-9  input/control outlines (3:1) */
+
+  --accent: #3e63dd;        /* indigo-9  solid buttons, active nav, focus ring */
+  --accent-hover: #3358d4;  /* indigo-10 */
+  --on-accent: #ffffff;
+  --link: #3a5bc7;          /* indigo-11 links and accent-colored text */
+  --accent-soft: #edf2fe;   /* indigo-3  selected chip, nav pill, info tint */
+  --accent-soft-text: #1f2d5c; /* indigo-12 text on accent-soft */
+  --focus: #3e63dd;         /* indigo-9 */
+
+  --success: #218358;       /* green-11 status text on surface */
+  --success-soft: #e6f6eb;  /* green-3 */
+  --success-soft-text: #193b2d; /* green-12 */
+  --warning: #ab6400;       /* amber-11 */
+  --warning-soft: #fff7c2;  /* amber-3 */
+  --warning-soft-text: #4f3422; /* amber-12 */
+  --danger: #ce2c31;        /* red-11 */
+  --danger-solid: #ce2c31;  /* red-11 as solid: red-9 under white text is 3.9:1 */
+  --on-danger: #ffffff;
+  --danger-soft: #feebec;   /* red-3 */
+  --danger-soft-text: #641723; /* red-12 */
+
+  /* Space (4/8 scale) */
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;
+  /* Radius */
+  --radius-s: 6px; --radius-m: 10px; --radius-l: 16px; --radius-full: 999px;
+  /* Elevation: overlays and sticky bars only */
+  --shadow-1: 0 1px 2px rgba(28, 32, 36, .06), 0 1px 1px rgba(28, 32, 36, .04);
+  --shadow-2: 0 8px 24px rgba(28, 32, 36, .12), 0 2px 6px rgba(28, 32, 36, .06);
+  /* Motion */
+  /* Material 3 duration tokens; use: references/micro-interactions.md §6 */
+  --dur-instant: 50ms; --dur-fast: 100ms; --dur-exit: 150ms; --dur-base: 200ms; --dur-slow: 300ms; --dur-large: 450ms;
+  --ease-enter: cubic-bezier(.25, 1, .5, 1);      /* easeOutQuart */
+  --ease-layout: cubic-bezier(.22, 1, .36, 1);    /* easeOutQuint */
+  --ease-exit: cubic-bezier(.55, 0, 1, .45);      /* easeInCirc */
+  --ease-standard: cubic-bezier(.2, 0, 0, 1);     /* M3 standard */
+  --ease-overshoot: cubic-bezier(.34, 1.3, .64, 1); /* ~3 %: small marks only */
+  /* Type (web/PWA) */
+  --font-ui: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; /* prepend a brand or script font, e.g. "IBM Plex Sans Thai" (see locale packs) */
+  --fs-display: 32px; --fs-title: 24px; --fs-heading: 20px; --fs-subhead: 17px;
+  --fs-body: 16px; --fs-small: 14px; --fs-caption: 12px;
+  --lh-tight: 1.35; --lh-body: 1.6;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111113;            /* slate-1 */
+    --surface: #18191b;       /* slate-2 */
+    --surface-2: #212225;     /* slate-3 */
+    --text: #edeef0;          /* slate-12 */
+    --text-2: #b0b4ba;        /* slate-11 */
+    --border: #363a3f;        /* slate-6 */
+    --border-strong: #696e77; /* slate-9 */
+
+    --accent: #3e63dd;        /* indigo-9 */
+    --accent-hover: #3358d4;  /* indigo-10 light value: dark indigo-10 under white is 4.3:1 */
+    --on-accent: #ffffff;
+    --link: #9eb1ff;          /* indigo-11 */
+    --accent-soft: #182449;   /* indigo-3 */
+    --accent-soft-text: #d6e1ff; /* indigo-12 */
+    --focus: #9eb1ff;         /* indigo-11: indigo-9 is too dark for a ring on slate-2 */
+
+    --success: #3dd68c;       /* green-11 */
+    --success-soft: #132d21;  /* green-3 */
+    --success-soft-text: #b1f1cb; /* green-12 */
+    --warning: #ffca16;       /* amber-11 */
+    --warning-soft: #302008;  /* amber-3 */
+    --warning-soft-text: #ffe7b3; /* amber-12 */
+    --danger: #ff9592;        /* red-11 */
+    --danger-solid: #ce2c31;  /* red-11 (light value) */
+    --on-danger: #ffffff;
+    --danger-soft: #3b1219;   /* red-3 */
+    --danger-soft-text: #ffd1d9; /* red-12 */
+  }
+}
+
+/* Manual toggle: <html data-theme="dark"> forces dark even when the OS is light;
+   data-theme="light" forces light (excluded above). Keep both dark blocks identical. */
+:root[data-theme="dark"] {
+  --bg: #111113;            /* slate-1 */
+  --surface: #18191b;       /* slate-2 */
+  --surface-2: #212225;     /* slate-3 */
+  --text: #edeef0;          /* slate-12 */
+  --text-2: #b0b4ba;        /* slate-11 */
+  --border: #363a3f;        /* slate-6 */
+  --border-strong: #696e77; /* slate-9 */
+
+  --accent: #3e63dd;        /* indigo-9 */
+  --accent-hover: #3358d4;  /* indigo-10 light value: dark indigo-10 under white is 4.3:1 */
+  --on-accent: #ffffff;
+  --link: #9eb1ff;          /* indigo-11 */
+  --accent-soft: #182449;   /* indigo-3 */
+  --accent-soft-text: #d6e1ff; /* indigo-12 */
+  --focus: #9eb1ff;         /* indigo-11: indigo-9 is too dark for a ring on slate-2 */
+
+  --success: #3dd68c;       /* green-11 */
+  --success-soft: #132d21;  /* green-3 */
+  --success-soft-text: #b1f1cb; /* green-12 */
+  --warning: #ffca16;       /* amber-11 */
+  --warning-soft: #302008;  /* amber-3 */
+  --warning-soft-text: #ffe7b3; /* amber-12 */
+  --danger: #ff9592;        /* red-11 */
+  --danger-solid: #ce2c31;  /* red-11 (light value) */
+  --on-danger: #ffffff;
+  --danger-soft: #3b1219;   /* red-3 */
+  --danger-soft-text: #ffd1d9; /* red-12 */
+}

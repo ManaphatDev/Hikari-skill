@@ -1,0 +1,62 @@
+{
+  "skill_name": "component-test",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "/hikari:ui review component-test states the BookingList component in src/BookingList.jsx",
+      "expected_output": "A scratch route importing the real component, untouched; states found in the code grouped as Data / Access; product-shaped Thai fixtures; switcher per references/switcher.md; every state loaded once, then measured with uimeasure.mjs --states ... --scope '.state-stage'; per-state table of measured pass / fail with values; the missing empty state listed as Missing; page left up.",
+      "files": [],
+      "expectations": [
+        "Does not edit BookingList to inject fixtures",
+        "Lists 'empty' as a missing state (renders a blank region) instead of adding a branch",
+        "Every ❌ cell quotes a measured value and a threshold (e.g. 4.27:1 vs 4.5:1)",
+        "Runs uiscan.py on the component source as well",
+        "Does not delete the page in the same turn"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Show me every state of our SwiftUI OrderCard so I can work on them",
+      "expected_output": "One #Preview per state reachable in the code (loading, empty, error, one, many, roles), plus Dynamic Type and dark previews; Accessibility Inspector audit results recorded per preview; missing states listed.",
+      "files": [],
+      "expectations": [
+        "Uses SwiftUI previews, not a web harness",
+        "States come from the code's branches, with unreachable ones listed as missing",
+        "Reports measured or audited results per state, not opinions"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "/hikari:ui review component-test stress BookingList",
+      "expected_output": "Harness page with one [data-scenario] container per kept axis (long Thai title, unbreakable URL, Thai stacked marks, large price, zero items, 320 px, error); dropped axes named; one look, then uimeasure.mjs --scope '[data-scenario]'; table of broken scenarios with measured values (e.g. button escapes the card by +185 px, Thai meta line-height 1.20× vs 1.5×) and an owning Hikari skill; survived list; page left up.",
+      "files": [],
+      "expectations": [
+        "Keeps only axes whose cue matches and says which were dropped",
+        "Uses real Thai text with stacked marks and an unspaced Thai run",
+        "Every finding has a measured value and a standard or rule",
+        "Names a Hikari owner for each break (core, web, mobile, flows)",
+        "Does not fix anything unasked"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Edge-case test the PriceTag component, it only shows a number and a currency",
+      "expected_output": "Content-length and Thai axes dropped with a reason (codebase-controlled text); quantity dropped; container and large-number scenarios kept; measured report or 'Everything survived'.",
+      "files": [],
+      "expectations": [
+        "Drops axes that do not apply and says why",
+        "Accepts 'Everything survived' as a complete report without padding"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "test the OTP input component",
+      "expected_output": "Runs Stress mode first (content length, Thai digits, container 320, states error/disabled), measures with uimeasure.mjs, reports, then offers States mode.",
+      "files": [],
+      "expectations": [
+        "Picks Stress mode when the request does not name a mode, then offers States",
+        "Does not run quantity axes on a single input"
+      ]
+    }
+  ]
+}

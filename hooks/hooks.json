@@ -1,0 +1,12 @@
+{
+  "description": "Scan UI files after each edit and once more before finishing",
+  "hooks": {
+    "PostToolUse": [
+      { "matcher": "Edit|Write|MultiEdit",
+        "hooks": [ { "type": "command", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/ui-hook.mjs", "edit"], "timeout": 30 } ] }
+    ],
+    "Stop": [
+      { "hooks": [ { "type": "command", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/ui-hook.mjs", "stop"], "timeout": 60 } ] }
+    ]
+  }
+}

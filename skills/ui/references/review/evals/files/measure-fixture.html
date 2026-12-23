@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>uimeasure fixture: known pass / fail values</title>
+<style>
+  body { font: 16px/1.5 Arial, sans-serif; margin: 16px; background: #fff; }
+  .s { border: 1px dashed #999; margin: 12px 0; padding: 8px; width: 280px; }
+  .fail-text { color: #777777; }          /* 4.48:1 on white: fails 4.5 */
+  .pass-text { color: #767676; }          /* 4.54:1 on white: passes */
+  .tiny { width: 20px; height: 20px; padding: 0; border: 1px solid #333; background: #fff; }
+  .tiny.nofocus:focus { outline: none; }
+  .ring:focus-visible { outline: 2px solid #cccccc; outline-offset: 2px; }   /* 1.6:1 ring: fails 1.4.11 */
+  .box { height: 24px; overflow: hidden; }                                   /* clips at 200 % and with text spacing */
+  .th { line-height: 1.2; width: 200px; }
+  .ok-btn { min-width: 44px; min-height: 44px; }
+  .shadowring { min-width: 44px; min-height: 44px; }
+  .shadowring:focus-visible { outline: none; box-shadow: 0 0 0 3px #d0d0d0; }   /* box-shadow ring 1.54:1: fails 1.4.11 */
+  .goodring:focus-visible { outline: none; box-shadow: 0 0 0 3px #1d4ed8; }  /* 6.7:1: passes */
+  .card { position: relative; padding: 8px; }
+  .card::before { content: ""; position: absolute; inset: 0; background: #1a1a1a; z-index: -1; }
+  .card p { color: #e6e6e6; }   /* 13.94:1 on the ::before surface; about 1.25:1 if the surface were missed */
+  .card { isolation: isolate; }
+</style></head>
+<body>
+<div class="s" data-scenario="contrast">
+  <p class="fail-text">Grey 777 text</p>
+  <p class="pass-text">Grey 767676 text</p>
+  <p class="rem-text" style="font-size:1rem;color:#767676">Sized in rem: grows with the browser text size</p>
+</div>
+<div class="s" data-scenario="targets">
+  <button class="tiny nofocus" aria-label="A">a</button><button class="tiny" aria-label="B">b</button>
+  <button class="ok-btn ring">OK</button>
+  <button class="shadowring">S</button><button class="ok-btn goodring">G</button>
+</div>
+<div class="s" data-scenario="clip">
+  <div class="box">One line that fits at 100 % only</div>
+</div>
+<div class="s" data-scenario="thai">
+  <p class="th" lang="th">ผู้ใหญ่ปั๊มน้ำมันที่ญี่ปุ่นเมื่อวานนี้แล้วกลับบ้านตอนเย็นพร้อมครอบครัว</p>
+</div>
+<div class="s" data-scenario="pseudo-surface">
+  <div class="card"><p class="on-dark">Light text on a dark ::before surface</p></div>
+</div>
+<div class="s" data-scenario="unbreakable">
+  <span>https://example.com/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</span>
+</div>
+</body></html>
