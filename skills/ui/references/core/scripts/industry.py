@@ -15,7 +15,7 @@ Run `uicolor.py brand <seed>` for accessible color roles and `examples-research`
 import json, sys
 from pathlib import Path
 
-TOOL_VERSION = "0.23.0"  # Hikari version
+TOOL_VERSION = "0.23.1"  # Hikari version
 DATA = Path(__file__).resolve().parent.parent / "references" / "industries.json"
 
 

@@ -25,7 +25,7 @@
 // reads per instance. --states loads <url>?<state-param>=<state> for each state (fresh load per state).
 // Exit 1 when any standard fails; exit 2, with "NOT MEASURED", when the page cannot be loaded (never a silent pass). Needs Node 18+ and Playwright (same lookup as uiscan's sibling tools).
 
-const TOOL_VERSION = '0.23.0'; // Hikari version
+const TOOL_VERSION = '0.23.1'; // Hikari version
 import { resolve, dirname } from 'node:path';
 import { createRequire } from 'node:module';
 import { fileURLToPath, pathToFileURL } from 'node:url';

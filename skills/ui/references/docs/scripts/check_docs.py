@@ -19,7 +19,7 @@ Optional project files (references/project-files.md), checked only when present:
 empty and their key parts present (links in research.md, Mermaid in screens-and-flows.md,
 before/after in qa-report.md...). Exit 1 when anything required is missing.
 """
-TOOL_VERSION = "0.23.0"  # Hikari version; copies in a team repo are compared against it
+TOOL_VERSION = "0.23.1"  # Hikari version; copies in a team repo are compared against it
 import json
 import pathlib
 import re

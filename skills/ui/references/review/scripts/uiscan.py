@@ -11,7 +11,7 @@ Exit code 1 if any finding with severity >= 3.
 This is a pattern scanner: every hit is a lead to confirm in context, not a verdict.
 It cannot judge layout, hierarchy or real rendered contrast; use the review passes for those.
 """
-TOOL_VERSION = "0.23.0"  # Hikari version; copies in a team repo are compared against it
+TOOL_VERSION = "0.23.1"  # Hikari version; copies in a team repo are compared against it
 import json
 import pathlib
 import re

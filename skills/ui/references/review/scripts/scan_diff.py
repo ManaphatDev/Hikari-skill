@@ -9,7 +9,7 @@ plus removed-line signals (aria-*, alt, focus, outline, prefers-*, lang, tabular
 tree (uncommitted and untracked files included). Read-only: never checks out or stashes.
 Exit 1 when the change introduces any finding of severity >= 3.
 """
-TOOL_VERSION = "0.23.0"  # Hikari version; copies in a team repo are compared against it
+TOOL_VERSION = "0.23.1"  # Hikari version; copies in a team repo are compared against it
 import json
 import pathlib
 import re

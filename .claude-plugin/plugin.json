@@ -1,6 +1,6 @@
 {
   "name": "hikari",
-  "version": "0.23.0",
+  "version": "0.23.1",
   "description": "UI/UX craft for mobile and web, from one idea to shipped screens: research real products, write the PRD and team docs (AGENTS.md, DESIGN.md, LOG.md), map screens, design with platform rules, then review, fix and stress-test against measured WCAG checks, with Thai localization built in. Built to produce interfaces that look like shipped products, not AI templates.",
   "author": {
     "name": "ManaphatDev"
